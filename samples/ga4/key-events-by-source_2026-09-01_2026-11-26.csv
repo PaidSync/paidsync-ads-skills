@@ -1,0 +1,37 @@
+# ----------------------------------------
+# Key events by Session source / medium and Event name
+# Account: Brindlecrew
+# Property: Brindlecrew web
+# ----------------------------------------
+#
+# Start date: 20260901
+# End date: 20261126
+Session source / medium,Event name,Key events
+google / cpc,sign_up,286
+google / organic,sign_up,96
+(direct) / (none),sign_up,88
+facebook / paid_social,sign_up,41
+newsletter / email,sign_up,23
+tradesforum.example / referral,sign_up,14
+bing / organic,sign_up,11
+linkedin / paid,sign_up,9
+google / organic,file_download,610
+google / cpc,file_download,262
+(direct) / (none),file_download,220
+tradesforum.example / referral,file_download,52
+bing / organic,file_download,41
+facebook / paid_social,file_download,40
+linkedin / paid,file_download,25
+newsletter / email,file_download,24
+google / cpc,generate_lead,19
+google / organic,generate_lead,14
+(direct) / (none),generate_lead,12
+newsletter / email,generate_lead,4
+facebook / paid_social,generate_lead,3
+tradesforum.example / referral,generate_lead,3
+bing / organic,generate_lead,2
+linkedin / paid,generate_lead,1
+(direct) / (none),purchase,22
+google / cpc,purchase,6
+google / organic,purchase,5
+newsletter / email,purchase,4

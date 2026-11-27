@@ -1,0 +1,9 @@
+Campaign report
+"September 1, 2026 - November 26, 2026"
+Campaign,Campaign status,Campaign type,Bid strategy type,Budget,Currency code,Impr.,Clicks,Cost,Conversions,All conv.
+Timesheets | Search | US,Enabled,Search,Maximize conversions,200.00,USD,64742,3017,12215.65,229.00,410.00
+PMax | Trades | US,Enabled,Performance Max,Maximize conversions,60.00,USD,182000,2640,4871.35,73.00,91.00
+Scheduling | Search | US,Enabled,Search,Maximize conversions,80.00,USD,39621,916,4183.30,60.00,104.00
+Competitors | Search | US,Enabled,Search,Maximize clicks,25.00,USD,2640,200,1599.20,0.00,0.00
+Brand | Search,Enabled,Search,Maximize conversions,30.00,USD,4098,1097,633.96,54.00,95.00
+Timesheets | Search | CA,Enabled,Search,Target CPA,40.00,USD,460,38,223.20,0.00,0.00

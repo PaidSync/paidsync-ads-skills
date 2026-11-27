@@ -1,0 +1,33 @@
+Search keyword report
+"September 1, 2026 - November 26, 2026"
+Keyword,Match type,Campaign,Ad group,Status,Quality Score,Clicks,Impr.,Currency code,Cost,Conversions
+brindlecrew,Exact match,Brand | Search,Brand,Enabled,10,429,1649,USD,222.74,28.00
+brindlecrew,Phrase match,Brand | Search,Brand,Enabled,9,588,2039,USD,360.79,21.00
+brindle crew,Phrase match,Brand | Search,Brand,Enabled,8,80,410,USD,50.43,5.00
+timesheet app for contractors,Phrase match,Timesheets | Search | US,Timesheet App,Enabled,7,289,2510,USD,1463.50,37.00
+construction timesheet app,Phrase match,Timesheets | Search | US,Timesheet App,Enabled,7,216,1870,USD,1101.70,29.00
+timesheet app,Phrase match,Timesheets | Search | US,Timesheet App,Enabled,6,491,5733,USD,2061.10,40.00
+mobile timesheet app,Phrase match,Timesheets | Search | US,Timesheet App,Enabled,6,84,860,USD,375.90,10.00
+free timesheet app,Phrase match,Timesheets | Search | US,Timesheet App,Enabled,5,175,2430,USD,572.85,18.00
+time card app,Phrase match,Timesheets | Search | US,Timesheet App,Paused, --,0,0,USD,0.00,0.00
+timesheet,Broad match,Timesheets | Search | US,Timesheet App,Enabled,4,1029,43779,USD,3044.85,7.00
+employee time clock app,Phrase match,Timesheets | Search | US,Time Clock App,Enabled,6,260,3030,USD,1169.60,27.00
+gps time clock app,Exact match,Timesheets | Search | US,Time Clock App,Enabled,8,89,790,USD,494.80,13.00
+time clock app for small business,Phrase match,Timesheets | Search | US,Time Clock App,Enabled,6,112,1390,USD,495.80,12.00
+crew time tracking,Phrase match,Timesheets | Search | US,GPS Time Tracking,Enabled,7,136,1150,USD,710.00,20.00
+job site time tracking,Phrase match,Timesheets | Search | US,GPS Time Tracking,Enabled,7,72,610,USD,390.40,9.00
+field employee time tracking,Phrase match,Timesheets | Search | US,GPS Time Tracking,Enabled,6,64,590,USD,335.15,7.00
+crew scheduling app,Phrase match,Scheduling | Search | US,Crew Scheduling,Enabled,6,140,1500,USD,806.30,17.00
+crew scheduling software,Phrase match,Scheduling | Search | US,Crew Scheduling,Enabled,6,130,2040,USD,798.40,12.00
+crew scheduling,Phrase match,Scheduling | Search | US,Crew Scheduling,Enabled,5,172,5361,USD,833.90,4.00
+job scheduling app for contractors,Phrase match,Scheduling | Search | US,Job Scheduling,Enabled,7,80,680,USD,485.10,11.00
+field service scheduling software,Phrase match,Scheduling | Search | US,Job Scheduling,Enabled,5,94,1530,USD,666.90,7.00
+plumber scheduling software,Phrase match,Scheduling | Search | US,Job Scheduling,Enabled,7,60,510,USD,388.70,8.00
+rotaply,Phrase match,Competitors | Search | US,Rotaply,Enabled,3,93,1210,USD,784.40,0.00
+rotaply alternative,Phrase match,Competitors | Search | US,Rotaply,Enabled,5,10,75,USD,97.20,0.00
+clockvane,Phrase match,Competitors | Search | US,Clockvane,Enabled,3,62,830,USD,464.40,0.00
+clockvane alternative,Phrase match,Competitors | Search | US,Clockvane,Enabled,5,4,30,USD,37.60,0.00
+punchwick,Phrase match,Competitors | Search | US,Punchwick,Enabled,2,31,495,USD,215.60,0.00
+timesheet app for contractors,Phrase match,Timesheets | Search | CA,Timesheet App,Enabled, --,12,140,USD,70.80,0.00
+construction timesheet app,Phrase match,Timesheets | Search | CA,Timesheet App,Enabled, --,8,90,USD,50.40,0.00
+employee time clock app,Phrase match,Timesheets | Search | CA,Timesheet App,Enabled, --,18,230,USD,102.00,0.00

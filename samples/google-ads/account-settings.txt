@@ -1,0 +1,5 @@
+Google Ads account settings, Brindlecrew (123-456-7890), read 27 Nov 2026
+Currency: USD
+Time zone: America/Chicago
+Auto-tagging: On
+Linked Google Analytics 4 property: Brindlecrew web

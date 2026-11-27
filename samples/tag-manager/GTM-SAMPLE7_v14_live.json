@@ -1,0 +1,978 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-11-27 09:12:40",
+    "containerVersion": {
+        "path": "accounts/6000000001/containers/100000001/versions/14",
+        "accountId": "6000000001",
+        "containerId": "100000001",
+        "containerVersionId": "14",
+        "container": {
+            "accountId": "6000000001",
+            "containerId": "100000001",
+            "name": "brindlecrew.example",
+            "publicId": "GTM-SAMPLE7",
+            "usageContext": [
+                "WEB"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "3",
+                "name": "Google tag - GA4",
+                "type": "googtag",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "tagId",
+                        "value": "G-EXAMPLE123"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479573"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "4",
+                "name": "Conversion Linker",
+                "type": "gclidw",
+                "parameter": [
+                    {
+                        "type": "boolean",
+                        "key": "enableCrossDomain",
+                        "value": "true"
+                    },
+                    {
+                        "type": "template",
+                        "key": "linkerDomains",
+                        "value": "brindlecrew.example, app.brindlecrew.example"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "5",
+                "name": "GA4 - sign_up",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "list",
+                        "key": "eventSettingsTable",
+                        "list": [
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "method"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - method}}"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "plan"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - plan}}"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "user_email"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - user_email}}"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "template",
+                        "key": "eventName",
+                        "value": "sign_up"
+                    },
+                    {
+                        "type": "template",
+                        "key": "measurementIdOverride",
+                        "value": "G-EXAMPLE123"
+                    }
+                ],
+                "firingTriggerId": [
+                    "20"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "6",
+                "name": "GA4 - generate_lead",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "eventName",
+                        "value": "generate_lead"
+                    },
+                    {
+                        "type": "template",
+                        "key": "measurementIdOverride",
+                        "value": "G-EXAMPLE123"
+                    }
+                ],
+                "firingTriggerId": [
+                    "24"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "7",
+                "name": "GA4 - login",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "eventName",
+                        "value": "login"
+                    },
+                    {
+                        "type": "template",
+                        "key": "measurementIdOverride",
+                        "value": "G-EXAMPLE123"
+                    }
+                ],
+                "firingTriggerId": [
+                    "21"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "8",
+                "name": "GA4 - purchase (old)",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "list",
+                        "key": "eventSettingsTable",
+                        "list": [
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "value"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - value}}"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "currency"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - currency}}"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "parameter",
+                                        "value": "transaction_id"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "parameterValue",
+                                        "value": "{{dlv - transaction_id}}"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "template",
+                        "key": "eventName",
+                        "value": "purchase"
+                    },
+                    {
+                        "type": "template",
+                        "key": "measurementIdOverride",
+                        "value": "G-EXAMPLE123"
+                    }
+                ],
+                "firingTriggerId": [
+                    "26"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent",
+                "paused": true
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "9",
+                "name": "Google Ads - Trial sign-up",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "boolean",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "template",
+                        "key": "orderId",
+                        "value": "{{dlv - transaction_id}}"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionId",
+                        "value": "1234567890"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionLabel",
+                        "value": "TrialSignupSample01"
+                    }
+                ],
+                "firingTriggerId": [
+                    "20"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "10",
+                "name": "Google Ads - Demo request",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "boolean",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionId",
+                        "value": "1234567890"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionLabel",
+                        "value": "DemoRequestSample02"
+                    }
+                ],
+                "firingTriggerId": [
+                    "23"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "11",
+                "name": "Google Ads - Paid subscription",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "boolean",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionValue",
+                        "value": "{{dlv - value}}"
+                    },
+                    {
+                        "type": "template",
+                        "key": "orderId",
+                        "value": "{{dlv - transaction_id}}"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionId",
+                        "value": "1234567890"
+                    },
+                    {
+                        "type": "template",
+                        "key": "currencyCode",
+                        "value": "{{dlv - currency}}"
+                    },
+                    {
+                        "type": "template",
+                        "key": "conversionLabel",
+                        "value": "PaidSubSample03"
+                    }
+                ],
+                "firingTriggerId": [
+                    "26"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "12",
+                "name": "Google Ads - User-provided data",
+                "type": "awec",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "mode",
+                        "value": "MANUAL"
+                    },
+                    {
+                        "type": "template",
+                        "key": "email",
+                        "value": "{{dlv - user_email}}"
+                    }
+                ],
+                "firingTriggerId": [
+                    "20"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "13",
+                "name": "Meta Pixel - Base",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script>\n!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};…}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '1234567890123456');\nfbq('track', 'PageView');\n</script>"
+                    },
+                    {
+                        "type": "boolean",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "14",
+                "name": "Meta Pixel - CompleteRegistration",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script>\nfbq('track', 'CompleteRegistration');\n</script>"
+                    },
+                    {
+                        "type": "boolean",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "20"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "15",
+                "name": "Meta Pixel - Purchase",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script>\nfbq('track', 'Purchase', {value: {{dlv - value}}, currency: '{{dlv - currency}}'});\n</script>"
+                    },
+                    {
+                        "type": "boolean",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "26"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "16",
+                "name": "LinkedIn Insight Tag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script type=\"text/javascript\">\n_linkedin_partner_id = \"1234567\";\nwindow._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];\nwindow._linkedin_data_partner_ids.push(_linkedin_partner_id);\n</script>\n<script type=\"text/javascript\">(function(l) {…})(window.lintrk);</script>"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "17",
+                "name": "LinkedIn - Trial sign-up",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script>\nwindow.lintrk('track', { conversion_id: 9000001 });\n</script>"
+                    }
+                ],
+                "firingTriggerId": [
+                    "20"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "tagId": "18",
+                "name": "LinkedIn - Trial sign-up (old)",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "html",
+                        "value": "<script>\nwindow.lintrk('track', { conversion_id: 9000002 });\n</script>"
+                    }
+                ],
+                "firingTriggerId": [
+                    "25"
+                ],
+                "consentSettings": {
+                    "consentStatus": "notSet"
+                },
+                "tagFiringOption": "oncePerEvent"
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "20",
+                "name": "CE - trial_signup",
+                "type": "customEvent",
+                "customEventFilter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "trial_signup"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "21",
+                "name": "CE - login",
+                "type": "customEvent",
+                "customEventFilter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "login"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "22",
+                "name": "Click - Book a demo button",
+                "type": "click",
+                "filter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Click Text}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "Book a demo"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "23",
+                "name": "PV - Contact",
+                "type": "pageview",
+                "filter": [
+                    {
+                        "type": "contains",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Path}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "/contact"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "24",
+                "name": "PV - Contact thanks",
+                "type": "pageview",
+                "filter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Path}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "/contact/thanks"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "25",
+                "name": "PV - Welcome",
+                "type": "pageview",
+                "filter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Path}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "/welcome"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "26",
+                "name": "PV - Billing success (app)",
+                "type": "pageview",
+                "filter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Hostname}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "app.brindlecrew.example"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Path}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "/billing/success"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "triggerId": "27",
+                "name": "PV - Pricing",
+                "type": "pageview",
+                "filter": [
+                    {
+                        "type": "equals",
+                        "parameter": [
+                            {
+                                "type": "template",
+                                "key": "arg0",
+                                "value": "{{Page Path}}"
+                            },
+                            {
+                                "type": "template",
+                                "key": "arg1",
+                                "value": "/pricing"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "variable": [
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "30",
+                "name": "dlv - method",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "method"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "31",
+                "name": "dlv - plan",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "plan"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "32",
+                "name": "dlv - user_email",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "user_email"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "33",
+                "name": "dlv - transaction_id",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "transaction_id"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "34",
+                "name": "dlv - value",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "value"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "35",
+                "name": "dlv - currency",
+                "type": "v",
+                "parameter": [
+                    {
+                        "type": "integer",
+                        "key": "dataLayerVersion",
+                        "value": "2"
+                    },
+                    {
+                        "type": "template",
+                        "key": "name",
+                        "value": "currency"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "36",
+                "name": "Const - GA4 ID",
+                "type": "c",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "value",
+                        "value": "G-EXAMPLE123"
+                    }
+                ]
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "variableId": "37",
+                "name": "Lookup - Environment",
+                "type": "smm",
+                "parameter": [
+                    {
+                        "type": "template",
+                        "key": "input",
+                        "value": "{{Page Hostname}}"
+                    },
+                    {
+                        "type": "template",
+                        "key": "defaultValue",
+                        "value": "production"
+                    },
+                    {
+                        "type": "list",
+                        "key": "map",
+                        "list": [
+                            {
+                                "type": "map",
+                                "map": [
+                                    {
+                                        "type": "template",
+                                        "key": "key",
+                                        "value": "staging.brindlecrew.example"
+                                    },
+                                    {
+                                        "type": "template",
+                                        "key": "value",
+                                        "value": "staging"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "EVENT",
+                "name": "Event"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "CLICK_TEXT",
+                "name": "Click Text"
+            },
+            {
+                "accountId": "6000000001",
+                "containerId": "100000001",
+                "type": "CLICK_URL",
+                "name": "Click URL"
+            }
+        ]
+    }
+}

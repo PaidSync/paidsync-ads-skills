@@ -1,0 +1,26 @@
+# ----------------------------------------
+# Events: Event name
+# Account: Brindlecrew
+# Property: Brindlecrew web
+# ----------------------------------------
+#
+# Start date: 20260901
+# End date: 20261126
+Event name,Event count,Key events
+page_view,171240,0
+user_engagement,101950,0
+session_start,63410,0
+scroll,52630,0
+first_visit,45880,0
+click,12880,0
+login,10470,0
+video_progress,3900,0
+form_start,3140,0
+view_search_results,2210,0
+video_start,2050,0
+file_download,1410,1274
+form_submit,1280,0
+video_complete,690,0
+sign_up,568,568
+generate_lead,58,58
+purchase,37,37

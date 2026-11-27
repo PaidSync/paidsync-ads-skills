@@ -1,0 +1,24 @@
+# ----------------------------------------
+# Traffic acquisition: Session source / medium, Session campaign
+# Account: Brindlecrew
+# Property: Brindlecrew web
+# ----------------------------------------
+#
+# Start date: 20260901
+# End date: 20261126
+Session source / medium,Session campaign,Sessions,Total users,Engaged sessions,Key events
+google / organic,(organic),21480,17020,13110,725
+(direct) / (none),(direct),14230,9870,8410,342
+google / cpc,Timesheets | Search | US,5110,4470,2930,354
+facebook / paid_social,bc_trials_us,3120,2810,1190,69
+google / cpc,PMax | Trades | US,2290,2140,690,39
+google / cpc,Scheduling | Search | US,1720,1530,890,99
+bing / organic,(organic),1720,1440,1010,54
+facebook / paid_social,bc_paidplans_us,1410,1290,520,15
+tradesforum.example / referral,(referral),1180,1010,790,69
+google / cpc,Brand | Search,1012,820,801,77
+newsletter / email,nov_newsletter,960,720,640,55
+linkedin / paid,bc_li_website_ops,431,402,251,27
+google / cpc,Competitors | Search | US,231,222,92,3
+linkedin / paid,bc_li_video,102,99,31,8
+google / cpc,Timesheets | Search | CA,44,42,21,1

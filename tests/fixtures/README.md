@@ -1,0 +1,1 @@
+Files in this folder are SYNTHETIC: made-up numbers, used only to check that the skills read a file layout correctly. They are not anyone's real data. The sample account in `samples/` has no Microsoft Advertising export, so the Microsoft layout is tested here instead.

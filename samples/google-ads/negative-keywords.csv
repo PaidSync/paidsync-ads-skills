@@ -1,0 +1,21 @@
+Negative keyword,Match type,Campaign,Level
+jobs,Broad match,Brand | Search,Campaign
+careers,Broad match,Brand | Search,Campaign
+salary,Broad match,Timesheets | Search | US,Campaign
+course,Broad match,Timesheets | Search | US,Campaign
+training,Broad match,Timesheets | Search | US,Campaign
+certification,Broad match,Timesheets | Search | US,Campaign
+pdf,Phrase match,Timesheets | Search | US,Campaign
+free timesheet app no sign up,Exact match,Timesheets | Search | US,Campaign
+free,Broad match,Scheduling | Search | US,Campaign
+nurse,Broad match,Scheduling | Search | US,Campaign
+hospital,Broad match,Scheduling | Search | US,Campaign
+school,Broad match,Scheduling | Search | US,Campaign
+bus,Broad match,Scheduling | Search | US,Campaign
+restaurant,Broad match,Scheduling | Search | US,Campaign
+salary,Broad match,Scheduling | Search | US,Campaign
+free,Broad match,Competitors | Search | US,Campaign
+jobs,Broad match,Competitors | Search | US,Campaign
+careers,Broad match,Competitors | Search | US,Campaign
+free,Broad match,Timesheets | Search | CA,Campaign
+jobs,Broad match,Timesheets | Search | CA,Campaign

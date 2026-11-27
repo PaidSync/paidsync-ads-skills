@@ -1,0 +1,14 @@
+# Example runs
+
+Each file is the full answer one skill gave on the made-up files in `samples/` (Brindlecrew, a fictional company). Each run was a clean Claude Code session with the collection installed by `npx skills add`, no connectors and no saved notes. The question is exactly what was typed. A short check against the files sits under each answer, including any slip found.
+
+- [`ad-waste-finder`](ad-waste-finder.md): I put our Google Ads, Meta and LinkedIn exports in the exports folder. Where are we wasting money? We sell Brindlecrew, a crew scheduling and timesheet app for trades businesses, and a trial sign-up is worth about $80 to us.
+- [`search-terms-cleanup`](search-terms-cleanup.md): Can you go through our Google Ads search terms in exports/google-ads and tell me which negative keywords to add, and which searches should become keywords? A trial sign-up is worth about $80 to us. We sell Brindlecrew, a crew scheduling and timesheet app for trades businesses like plumbers, electricians, cleaners and landscapers.
+- [`ads-results-recap`](ads-results-recap.md): Write a short recap of our paid ads results since 1 September for my co-founder. The Google Ads, Meta, LinkedIn and GA4 exports are in the exports folder.
+- [`ads-drop-diagnosis`](ads-drop-diagnosis.md): The cost per conversion in our Timesheets | Search | US campaign jumped from mid-October. Why? The Google Ads exports, including the change history, are in exports/google-ads.
+- [`google-ads-audit`](google-ads-audit.md): I'm taking over this Google Ads account. Can you audit it from the exports in exports/google-ads? The goal is trial sign-ups at about $80 each.
+- [`meta-ads-audit`](meta-ads-audit.md): Audit our Meta ads please. Are any of the ads tired? Exports are in exports/meta. A trial sign-up is worth about $80 to us.
+- [`conversion-tracking-check`](conversion-tracking-check.md): GA4 and Google Ads don't agree on how many sign-ups and demo requests we got. Is our conversion tracking right? Exports are in exports/google-ads, exports/ga4, exports/meta, exports/linkedin and exports/tag-manager.
+- [`tag-manager-audit`](tag-manager-audit.md): Here is our Google Tag Manager container export, in exports/tag-manager. Is our tag setup right?
+- [`ad-copy-writer`](ad-copy-writer.md): Write new headlines and descriptions for our Timesheet App ad group in the Timesheets | Search | US campaign, based on what is working. The ads and search terms exports are in exports/google-ads. We sell Brindlecrew: crews clock in from their phones with GPS, timesheets export to payroll, it works offline on job sites, and there is a 14-day free trial. Keep prices out of the ads.
+- [`ad-budget-pacing`](ad-budget-pacing.md): Today is 27 November 2026. Our Google Ads budget for November is $9,200 across all campaigns. Are we going to overspend? The day by day file and the campaigns export are in exports/google-ads.

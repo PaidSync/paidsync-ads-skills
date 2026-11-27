@@ -1,0 +1,5 @@
+Conversion action,Action optimization,Conversion source,Category,Count,Click-through conv. window,Attribution model,Status,"Include in ""Conversions"""
+Trial sign-up,Primary,Website,Sign-up,One,30 days,Data-driven,Enabled,Yes
+Demo request,Primary,Website,Submit lead form,Every,30 days,Data-driven,Enabled,Yes
+Paid subscription,Secondary,Website,Purchase,Every,30 days,Data-driven,Enabled,No
+Brindlecrew web (web) sign_up,Secondary,Website (Google Analytics 4),Sign-up,One,30 days,Data-driven,Enabled,No

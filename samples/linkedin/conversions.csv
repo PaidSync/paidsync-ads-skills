@@ -1,0 +1,5 @@
+Conversion Name,Conversion ID,Type,Enabled,Attribution,Click window (days),View window (days),Campaigns attached
+Trial sign-up,9000001,Sign up,Yes,Last touch by campaign,30,7,2
+Trial sign-up (copy),9000002,Sign up,Yes,Last touch by campaign,30,7,2
+Demo request,9000003,Lead,Yes,Last touch by campaign,30,7,0
+Paid subscription,9000004,Purchase,No,Last touch by campaign,30,7,0

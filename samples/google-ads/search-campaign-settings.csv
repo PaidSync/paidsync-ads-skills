@@ -1,0 +1,7 @@
+Campaign,Campaign type,Campaign status,Bid strategy type,Target CPA,Budget,Currency code,Networks,Locations,Location option,Start date
+Brand | Search,Search,Enabled,Maximize conversions,,30.00,USD,Google Search only (search partners off; Display Network off),United States,Presence: people in or regularly in your locations,2025-04-02
+Timesheets | Search | US,Search,Enabled,Maximize conversions,,200.00,USD,Google Search and search partners (Display Network off),United States,"Presence or interest: people in, regularly in, or interested in your locations",2025-04-02
+Scheduling | Search | US,Search,Enabled,Maximize conversions,,80.00,USD,"Google Search, search partners and Display Network",United States,Presence: people in or regularly in your locations,2025-06-10
+Competitors | Search | US,Search,Enabled,Maximize clicks,,25.00,USD,Google Search only (search partners off; Display Network off),United States,Presence: people in or regularly in your locations,2026-09-01
+Timesheets | Search | CA,Search,Enabled,Target CPA,70.00,40.00,USD,Google Search only (search partners off; Display Network off),Canada,Presence: people in or regularly in your locations,2026-11-02
+PMax | Trades | US,Performance Max,Enabled,Maximize conversions,,60.00,USD,All Google channels,United States,Presence: people in or regularly in your locations,2026-08-20
