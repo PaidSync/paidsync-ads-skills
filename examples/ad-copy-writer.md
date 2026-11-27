@@ -17,12 +17,12 @@ These numbers come from the ads export for 1 Sep to 26 Nov.
 | "Timesheet App for Contractors" ad | Good | 1,416 | 3.99% | 104 | 7.34% | $52.42 |
 | "#1 Timesheet App" ad | Poor | 868 | 3.99% | 37 | 4.26% | $85.64 |
 
-Both ads get clicked at the same rate. The specific ad, with crews, GPS, payroll and offline, turns clicks into sign-ups at almost twice the rate of the generic "best app" ad.
+Both ads get clicked at the same rate. The specific ad, with crews, GPS, payroll and offline, turns clicks into recorded conversions (trials and demos together) at almost twice the rate of the generic "best app" ad.
 
 The search terms show the same pattern:
 - **"Contractor" searches:** 5 terms, 38 conversions from $1,372.80. "Timesheet app for contractors" costs $35.40 per conversion.
 - **"Construction" searches:** 4 terms, 29 conversions. "Construction timesheet app" alone brought 19.
-- **"Free" app searches:** 20 conversions at $20 to $32 each. People looking for something free still sign up for the trial, so the trial belongs in the headlines.
+- **"Free" app searches:** 20 recorded conversions at $20 to $48 each. People looking for something free still convert, so the trial belongs in the headlines.
 - **Mobile, phone, field-worker and offline searches:** 14 conversions. No headline in the group speaks to "timesheet app for employees" (8 conversions) or "subcontractors" (3).
 
 ## Problems with the "#1 Timesheet App" ad
@@ -76,7 +76,7 @@ Four headlines contain "timesheet app". Nothing is pinned, so Google can test co
 
 ## Related: wasted spend
 
-14 search terms in this group spent $1,960.80 and brought no conversions. They're mostly people looking for something else: "timesheet template", "timesheet calculator", "printable timesheet", "timesheet clerk jobs", "nurse timesheet". New copy won't stop that spend; negative keywords will. I can run a search-terms cleanup next and make sure none of the negatives block searches that convert.
+13 search terms in this group that are not yet excluded spent $1,920.20 and brought no conversions (one more, already excluded, spent $40.60 before it was blocked). They're mostly people looking for something else: "timesheet template", "timesheet calculator", "printable timesheet", "timesheet clerk jobs", "nurse timesheet". New copy won't stop that spend; negative keywords will. I can run a search-terms cleanup next and make sure none of the negatives block searches that convert.
 
 ## What this can't predict
 

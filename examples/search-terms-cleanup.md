@@ -35,8 +35,8 @@ meaning
 "how to"
 "customer service"
 ```
-- **Spend covered: $818**, mostly login searches ($546).
-- **Login searches** are existing users or people looking for a competitor's login page. This includes `brindlecrew login` ($141 and 0 conversions in Brand) and `rotaply login`, `clockvane login` and `punchwick login`.
+- **Spend covered: $894**, mostly login searches ($546).
+- **Login searches** are existing users or people looking for a competitor's login page. This includes `brindlecrew login` ($141 and 0 conversions in Brand) and `rotaply login`, `shiftbramble login` and `punchwick login`.
 - **`jobs`** is currently blocked only in Brand, Competitors and CA, so job seekers are getting through in Timesheets US and Scheduling.
 - **Plurals:** a broad negative `jobs` does **not** block "job", so `job site time tracking` and `job scheduling app` (both converting) are safe.
 
@@ -53,7 +53,7 @@ codes
 nurse
 nannies
 ```
-- **Spend covered: $1,765.** These are people looking for a free spreadsheet, a calculator or a definition, not an app.
+- **Spend covered: $1,727** (not counting searches the shared list already catches). These are people looking for a free spreadsheet, a calculator or a definition, not an app.
 - `timesheet template`, `free timesheet template` and `timesheet spreadsheet template` alone cost $1,004 with 0 conversions.
 - The calculator searches cost $413 and the printable ones $271.
 
@@ -65,7 +65,7 @@ pilot
 "cabin crew"
 film
 ```
-- **Spend covered: $470.** These are aviation and film crew searches, which Brindlecrew isn't for.
+- **Spend covered: $469.** These are aviation and film crew searches, which Brindlecrew isn't for.
 
 **Campaign level: Brand | Search**
 ```
@@ -74,7 +74,7 @@ address
 ```
 - **Spend covered: $13.** These are support lookups, not new trials.
 
-**Overblocking check: passed.** I tested every negative, using its own match rule, against all 72 converting searches and all enabled keywords in the campaigns it would cover. Nothing was caught. I deliberately left out three words:
+**Overblocking check: passed.** I tested every negative, using its own match rule, against all 59 converting searches and all enabled keywords in the campaigns it would cover. Nothing was caught. I deliberately left out three words:
 - **`free`:** free searches brought in 27 conversions at about $20–48 each.
 - **`crew`:** it appears in most of your best searches.
 - **`rotaply`:** `brindlecrew vs rotaply` converted in Brand.
@@ -121,8 +121,8 @@ All 26 have converted, aren't keywords yet, and cost less than $80 per conversio
 
 | Item | Spend so far | What next |
 |---|---|---|
-| **Competitors \| Search \| US**, the whole campaign | $1,087 after the login and customer service blocks, on 0 conversions | It has never recorded a conversion, not even a GA4 sign-up. That's well over 3× target, but the cause is the keywords themselves (`rotaply` $327, `clockvane` $208, `punchwick` $97), not stray searches, so negatives can't fix it. I'd pause it, or rebuild it on a conversion-based bid strategy instead of Maximize clicks. |
-| **Timesheets \| Search \| CA** | $205 (campaign total $223) on 0 conversions | **Check tracking first.** It has recorded no conversions of any kind, including GA4, since it launched on 2 Nov. It will pass $240 in about 2 days, so look again on **1 Dec**. |
+| **Competitors \| Search \| US**, the whole campaign | $1,087 after the login and customer service blocks, on 0 conversions | It has recorded no Google Ads conversion. GA4 shows 3 key events from it, of a type these files do not show. That's well over 3× target, but the cause is the keywords themselves (`rotaply` $327, `shiftbramble` $208, `punchwick` $97), not stray searches, so negatives can't fix it. I'd pause it, or rebuild it on a conversion-based bid strategy instead of Maximize clicks. |
+| **Timesheets \| Search \| CA** | $205 (campaign total $223) on 0 conversions | **Check tracking first.** It has recorded no Google Ads conversion since it launched on 2 Nov; GA4 shows 1 key event from it, of a type these files do not show. It will pass $240 in about 2 days, so look again on **1 Dec**. |
 
 ## 4. Protected words
 These appear in converting searches or active keywords, so they must not be used as negatives: free, crew, job, scheduling, time, tracking, clock, timesheet, app, software, construction, contractor(s), subcontractors, cleaning, landscape, landscaping, plumber, plumbing, field, gps, mobile, offline, phone, employee(s), small business, best, pricing, reviews, download, rotaply, brindlecrew, brindle.

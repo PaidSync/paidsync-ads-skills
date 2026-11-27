@@ -24,7 +24,7 @@ Both sides have plenty of conversions, so this isn't chance. The weekly numbers 
 - **Conversion rate fell:** 11.5% → 6.3%. This is what drove the CPA up.
 - **Cost per click fell:** $4.61 → $3.82, because the new traffic is cheap. It isn't the problem.
 
-The other campaigns barely moved over the same dates, so the jump is confined to this one.
+Performance Max also moved over the same dates: its cost per conversion rose from $56.59 to $86.95, so look at it next.
 
 **The broad `timesheet` keyword** (it only ran from 14 Oct, so its whole-period numbers are all after the change):
 

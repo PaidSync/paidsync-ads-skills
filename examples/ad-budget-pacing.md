@@ -33,7 +33,7 @@
 
 The new budgets add up to $285 a day. Brand will likely use only about $7 of its $30, so actual spend should be about $250–260 a day.
 
-**What this can't know:** demand over Black Friday weekend and Cyber Monday, how much spend has already happened today, and any budget changes made since the export. Weekends in this account usually run about $180–220 a day, which would help. Weekdays run $330–490.
+**What this can't know:** demand over Black Friday weekend and Cyber Monday, how much spend has already happened today, and any budget changes made since the export. In November, leaving out Thanksgiving, weekends ran $133–219 a day and weekdays $274–489.
 
 **Next step:** If you want, I can re-run this on Monday morning with a fresh export, so there's still time to adjust for the last day.
 

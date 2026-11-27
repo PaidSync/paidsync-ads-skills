@@ -49,7 +49,7 @@
 
 Also add negatives in Scheduling (`airline`, `flight`, `pilot`, `cabin`, `film`, `jobs`) and turn off auto-applied recommendations.
 
-Together, the cuts in fixes 1 and 2 plus the Scheduling negatives come to about $1,370 a month.
+Together, the cuts in fixes 1 and 2 plus the Scheduling negatives come to about $2,000 a month, projected from the days the broad keyword has run.
 
 ### What these exports can't show
 - Whether auto-apply is still on.

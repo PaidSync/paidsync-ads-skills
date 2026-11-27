@@ -55,8 +55,8 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 > #### Waste, ranked by money
 > | # | What | Spend | Sign-ups | Expected at $80 | Call | Why |
 > |---|---|---|---|---|---|---|
-> | 1 | Template, calculator and how-to searches (Timesheets US, all from the broad `timesheet` keyword) | $1,851.80 | 0 | 23 | **Cut** | People want a free template, not an app |
-> | 2 | Competitors campaign (whole) | $1,599.20 | 0 | 20 | **Cut** | No conversions in 87 days, bidding to maximise clicks at $7–9 a click. Includes $364 of "rotaply login" or "clockvane customer service" searches from the competitors' own customers |
+> | 1 | Template, calculator and how-to searches (broad-match searches in the Timesheet App ad group, Timesheets US) | $1,851.80 | 0 | 23 | **Cut** | People want a free template, not an app |
+> | 2 | Competitors campaign (whole) | $1,599.20 | 0 | 20 | **Cut** | No conversions in 87 days, bidding to maximise clicks at $7–9 a click. Includes $364 of "rotaply login" or "shiftbramble customer service" searches from the competitors' own customers |
 > | 3 | Airline, flight, pilot, cabin and film crew searches (Scheduling) | $516.70 | 0 | 6.5 | **Cut** | Not trades crews |
 > | 4 | "brindlecrew login", "sign in" and "support" (Brand) | $196.31 | 0 | 2.5 | **Cut** | Existing customers trying to log in |
 > | 5 | Job-seeker searches like "crew scheduling jobs" (Scheduling) | $105.60 | 0 | 1.3 | **Cut** | Job seekers |
@@ -87,7 +87,7 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 
 ## Live accounts with PaidSync (optional)
 
-Every skill here works from files and stays useful without anything else. If you would rather not export, want several accounts or platforms in one answer, or want the fixes made for you, PaidSync connects your ad accounts and tracking (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more) to Claude or ChatGPT. The skills then read the live data and make each change only after you approve it. PaidSync has a free plan and paid plans.
+Every skill here works from files and stays useful without anything else. If you would rather not export, want live numbers, or want the fixes made for you, PaidSync connects your ad accounts and tracking (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more) to Claude or ChatGPT. The skills then read the live data and make each change only after you approve it. PaidSync has a free plan and paid plans.
 
 To add it, search for PaidSync in Claude's connector directory or in ChatGPT's apps. When it is connected in your chat, the skills use it; without it, they work from your files.
 

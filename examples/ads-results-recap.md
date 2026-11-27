@@ -40,7 +40,7 @@ Each platform counts results its own way and over its own attribution window, so
 GA4 gives each conversion to the last session's source, while each ad platform claims conversions with its own rules. They will never match exactly. Even so, the gaps for LinkedIn conversions (23 vs 9) and Google demos (92 vs 19) are too big to ignore.
 
 ## Next step
-Pause Competitors Search, Meta Paid plans and Timesheets CA. Together they spend about $95 a day with no results, and that money could go back to the campaigns that are producing sign-ups.
+Pause Competitors Search, Meta Paid plans and Timesheets CA. Their budgets add up to $95 a day, and last week they actually spent about $48 a day, with no results (Meta Paid plans is set to optimise for Purchase and recorded none), and that money could go back to the campaigns that are producing sign-ups.
 
 ## Notes
 - **LinkedIn may be counting sign-ups twice.** Its "Trial sign-up" action and a "Trial sign-up (copy)" are both active on the same 2 campaigns.

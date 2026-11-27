@@ -31,7 +31,7 @@ time clock app for employees,Phrase match (close variant),None,Timesheets | Sear
 plumber scheduling software,Phrase match,Added,Scheduling | Search | US,Job Scheduling,34,290,11.72%,USD,6.60,224.40,14.71%,5.00,44.88
 brindlecrew,Exact match,Added,Brand | Search,Brand,412,1540,26.75%,USD,0.52,214.24,6.55%,27.00,7.93
 crew time tracking app,Phrase match,None,Timesheets | Search | US,GPS Time Tracking,41,330,12.42%,USD,5.20,213.20,14.63%,6.00,35.53
-clockvane,Phrase match,Added,Competitors | Search | US,Clockvane,27,380,7.11%,USD,7.70,207.90,0.00%,0.00,0.00
+shiftbramble,Phrase match,Added,Competitors | Search | US,Shiftbramble,27,380,7.11%,USD,7.70,207.90,0.00%,0.00,0.00
 printable timesheet,Broad match,None,Timesheets | Search | US,Timesheet App,74,3100,2.39%,USD,2.60,192.40,0.00%,0.00,0.00
 construction crew timesheet app,Phrase match,None,Timesheets | Search | US,Timesheet App,38,300,12.67%,USD,5.05,191.90,13.16%,5.00,38.38
 field employee time tracking,Phrase match,Added,Timesheets | Search | US,GPS Time Tracking,37,360,10.28%,USD,5.15,190.55,10.81%,4.00,47.64
@@ -52,7 +52,7 @@ timesheet app for phone,Phrase match,None,Timesheets | Search | US,Timesheet App
 airline crew scheduling software,Phrase match,None,Scheduling | Search | US,Crew Scheduling,22,640,3.44%,USD,5.60,123.20,0.00%,0.00,0.00
 employee time clock app with gps,Phrase match,None,Timesheets | Search | US,Time Clock App,24,210,11.43%,USD,5.10,122.40,16.67%,4.00,30.60
 free time clock app for small business,Phrase match,None,Timesheets | Search | US,Time Clock App,33,480,6.88%,USD,3.70,122.10,12.12%,4.00,30.52
-clockvane login,Phrase match,None,Competitors | Search | US,Clockvane,16,190,8.42%,USD,7.20,115.20,0.00%,0.00,0.00
+shiftbramble login,Phrase match,None,Competitors | Search | US,Shiftbramble,16,190,8.42%,USD,7.20,115.20,0.00%,0.00,0.00
 field employee time tracking software,Phrase match,None,Timesheets | Search | US,GPS Time Tracking,21,170,12.35%,USD,5.40,113.40,14.29%,3.00,37.80
 timesheet app offline,Phrase match,None,Timesheets | Search | US,Timesheet App,28,310,9.03%,USD,3.80,106.40,7.14%,2.00,53.20
 cleaning crew scheduling app,Phrase match,None,Scheduling | Search | US,Crew Scheduling,18,160,11.25%,USD,5.70,102.60,16.67%,3.00,34.20
@@ -72,7 +72,7 @@ timesheet app for contractors,Phrase match,Added,Timesheets | Search | CA,Timesh
 timesheet app login,Phrase match,None,Timesheets | Search | US,Timesheet App,19,160,11.88%,USD,3.60,68.40,0.00%,0.00,0.00
 timesheet calculator with lunch,Broad match,None,Timesheets | Search | US,Timesheet App,22,700,3.14%,USD,2.90,63.80,0.00%,0.00,0.00
 free timesheet app for contractors,Phrase match,None,Timesheets | Search | US,Timesheet App,17,180,9.44%,USD,3.60,61.20,17.65%,3.00,20.40
-clockvane app,Phrase match,None,Competitors | Search | US,Clockvane,8,110,7.27%,USD,7.60,60.80,0.00%,0.00,0.00
+shiftbramble app,Phrase match,None,Competitors | Search | US,Shiftbramble,8,110,7.27%,USD,7.60,60.80,0.00%,0.00,0.00
 crew scheduling jobs,Phrase match,None,Scheduling | Search | US,Crew Scheduling,14,410,3.41%,USD,4.20,58.80,0.00%,0.00,0.00
 rotaply alternative,Phrase match,Added,Competitors | Search | US,Rotaply,6,45,13.33%,USD,9.80,58.80,0.00%,0.00,0.00
 time clock kiosk app for small business,Phrase match,None,Timesheets | Search | US,Time Clock App,13,120,10.83%,USD,4.50,58.50,0.00%,0.00,0.00
@@ -92,9 +92,9 @@ timesheet clerk jobs,Broad match,None,Timesheets | Search | US,Timesheet App,14,
 timesheet meaning,Broad match,None,Timesheets | Search | US,Timesheet App,16,1100,1.45%,USD,2.40,38.40,0.00%,0.00,0.00
 nurse timesheet,Broad match,None,Timesheets | Search | US,Timesheet App,12,420,2.86%,USD,3.20,38.40,0.00%,0.00,0.00
 rotaply alternatives for contractors,Phrase match,None,Competitors | Search | US,Rotaply,4,30,13.33%,USD,9.60,38.40,0.00%,0.00,0.00
-clockvane alternative,Phrase match,Added,Competitors | Search | US,Clockvane,4,30,13.33%,USD,9.40,37.60,0.00%,0.00,0.00
+shiftbramble alternative,Phrase match,Added,Competitors | Search | US,Shiftbramble,4,30,13.33%,USD,9.40,37.60,0.00%,0.00,0.00
 cabin crew scheduling,Phrase match,None,Scheduling | Search | US,Crew Scheduling,8,300,2.67%,USD,4.60,36.80,0.00%,0.00,0.00
-clockvane customer service,Phrase match,None,Competitors | Search | US,Clockvane,5,70,7.14%,USD,7.10,35.50,0.00%,0.00,0.00
+shiftbramble customer service,Phrase match,None,Competitors | Search | US,Shiftbramble,5,70,7.14%,USD,7.10,35.50,0.00%,0.00,0.00
 film crew scheduling app,Phrase match,None,Scheduling | Search | US,Crew Scheduling,7,150,4.67%,USD,5.00,35.00,0.00%,0.00,0.00
 brindlecrew sign in,Phrase match,None,Brand | Search,Brand,58,170,34.12%,USD,0.59,34.22,0.00%,0.00,0.00
 time clock app for employees,Phrase match (close variant),None,Timesheets | Search | CA,Timesheet App,5,70,7.14%,USD,5.40,27.00,0.00%,0.00,0.00

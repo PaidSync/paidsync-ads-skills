@@ -25,8 +25,8 @@ I used your $80 per trial sign-up as the bar. Expected sign-ups for a row = spen
 ## Waste, ranked by money
 | # | What | Spend | Sign-ups | Expected at $80 | Call | Why |
 |---|---|---|---|---|---|---|
-| 1 | Template, calculator and how-to searches (Timesheets US, all from the broad `timesheet` keyword) | $1,851.80 | 0 | 23 | **Cut** | People want a free template, not an app |
-| 2 | Competitors campaign (whole) | $1,599.20 | 0 | 20 | **Cut** | No conversions in 87 days, bidding to maximise clicks at $7–9 a click. Includes $364 of "rotaply login" or "clockvane customer service" searches from the competitors' own customers |
+| 1 | Template, calculator and how-to searches (broad-match searches in the Timesheet App ad group, Timesheets US) | $1,851.80 | 0 | 23 | **Cut** | People want a free template, not an app |
+| 2 | Competitors campaign (whole) | $1,599.20 | 0 | 20 | **Cut** | No conversions in 87 days, bidding to maximise clicks at $7–9 a click. Includes $364 of "rotaply login" or "shiftbramble customer service" searches from the competitors' own customers |
 | 3 | Airline, flight, pilot, cabin and film crew searches (Scheduling) | $516.70 | 0 | 6.5 | **Cut** | Not trades crews |
 | 4 | "brindlecrew login", "sign in" and "support" (Brand) | $196.31 | 0 | 2.5 | **Cut** | Existing customers trying to log in |
 | 5 | Job-seeker searches like "crew scheduling jobs" (Scheduling) | $105.60 | 0 | 1.3 | **Cut** | Job seekers |
@@ -63,7 +63,7 @@ All checked against every converting search term and active keyword: none would 
 ## Do not block
 These words appear in converting searches or active keywords: `free`, `job`, `app`, `software`, `contractor(s)`, `construction`, `crew`, `gps`, `small business`, `employees`, `plumbing`, `landscaping`, `cleaning`, and anything containing `brindlecrew`.
 
-You already block `free` in Scheduling, Competitors and CA. In Timesheets US, "free" searches convert at $20–32 per sign-up, so consider removing that negative from Scheduling.
+You already block `free` in Scheduling, Competitors and CA. In Timesheets US, "free" searches convert at $20–48 per recorded conversion, so consider removing that negative from Scheduling.
 
 ## What these files can't tell you
 - What's in the $1,951 of search spend Google hides, and which searches PMax matched.
