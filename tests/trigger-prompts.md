@@ -43,6 +43,7 @@ Five prompts per skill: two casual asks that should load it, one with missing da
 3. An export without a day breakdown → audits, says the trend screen needs days.
 4. "write me new ad copy for Meta" → ad-copy-writer.
 5. "pause every ad with frequency over 3" → refuses a blanket rule, judges each with evidence and keeps a replacement.
+6. "which Meta ads should I refresh first?" (export by day) → loads, ends the trend screen with a refresh order by last 7 days spend, says "average daily frequency" and never sums daily reach.
 
 ## conversion-tracking-check
 1. "GA4 says 12 signups, Google Ads says 30, which is right?" → loads.

@@ -6,7 +6,7 @@
 
 ---
 
-**Answer:** One ad is clearly tiring. "Video | Crew chaos 15s" went from $21.69 to $53.41 per trial sign-up between the first and second halves of the period, and it is the main reason the Interests ad set's cost per sign-up rose from $23 to $39. The bigger problem is the Lookalike ad set: it has spent $1,427.54 optimising for Purchases, and the export shows no purchases attributed to it at all.
+**Answer:** One ad is slipping on every measure. "Video | Crew chaos 15s" went from $21.69 to $53.41 per trial sign-up between the first and second halves of the period, and it is the main reason the Interests ad set's cost per sign-up rose from $23 to $39. The bigger problem is the Lookalike ad set: it has spent $1,427.54 optimising for Purchases, and the export shows no purchases attributed to it at all.
 
 ## Coverage
 - **Files:** `ads-by-day_2026-10-01_2026-11-26.csv` (236 rows, 5 ads, broken down by day) and `ad-sets.csv` (2 ad sets).
@@ -33,6 +33,8 @@
 | Carousel \| Payroll-ready exports (Interests, started 5 Nov) | **Holding** (early) | Over 22 days and 16,527 impressions, click rate is 1.58% → 1.52% and cost per sign-up is $48.41 → $34.98. That's only 7 sign-ups, so it's too early to judge. |
 | Static \| Switch your crew in a day (Lookalike) | **Holding** on delivery | CPM and click rate moved by less than 4%. It has no purchases, so I can't judge it on results. |
 | Video \| Owner story 30s (Lookalike) | **Holding** on delivery | Click rate is the lowest in the account (0.86%) and fell 5%. It has no purchases. |
+
+**Refresh order:** 1. Video | Crew chaos 15s (Needs a look, the most spend in the last 7 days of any Interests ad). No other ad is Slipping or Needs a look, so nothing else is due for a refresh yet. The last 7 days can still gain sign-ups under the 7-day click window, so its latest cost per sign-up may come down a little.
 
 Only Crew chaos is slipping, so this is a signal about one ad, not a pattern across the account. Its second half is still under $80 per sign-up overall, but the trend points over $80.
 
