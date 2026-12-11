@@ -6,7 +6,7 @@
 
 ---
 
-**Answer:** One ad is clearly tiring. "Video | Crew chaos 15s" went from $21.69 to $53.41 per trial sign-up between the first and second halves of the period, and it is the main reason the Interests ad set's cost per sign-up rose from $23 to $39. The bigger problem is the Lookalike ad set: it has spent $1,427.54 optimising for Purchases, and the export shows no purchases attributed to it at all.
+**Answer:** One ad is slipping on every measure. "Video | Crew chaos 15s" went from $21.69 to $53.41 per trial sign-up between the first and second halves of the period, and it is the main reason the Interests ad set's cost per sign-up rose from $23 to $39. The bigger problem is the Lookalike ad set: it has spent $1,427.54 optimising for Purchases, and the export shows no purchases attributed to it at all.
 
 ## Coverage
 - **Files:** `ads-by-day_2026-10-01_2026-11-26.csv` (236 rows, 5 ads, broken down by day) and `ad-sets.csv` (2 ad sets).

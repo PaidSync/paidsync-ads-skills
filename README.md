@@ -1,8 +1,8 @@
-# Ads skills for AI agents
+# Free Google Ads and Meta Ads skills for Claude Code, Codex, Cursor and claude.ai
 
-Ten free skills that turn the exports every advertiser already has into clear answers: where money is wasted, which searches to block, why results dropped, whether tracking counts right, and what to write next. They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files.
+Ten free PPC skills that audit Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, budget pacing and a results report. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
 
-Every skill reads files you give it (CSV exports, a Tag Manager container, a screenshot). It shows the numbers behind each finding and says plainly what the data cannot prove. No account, key or connection is needed.
+They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill are in this repo, so you can see the result before you install anything.
 
 ## Install
 
@@ -12,30 +12,36 @@ One command, from the folder you work in:
 npx skills add PaidSync/paidsync-ads-skills
 ```
 
-Pick skills and agents when asked, or install everything for Claude Code and Codex in one go:
+Pick skills and agents when asked, or install all ten for every agent in one go:
 
 ```bash
-npx skills add PaidSync/paidsync-ads-skills --skill '*' -a claude-code -a codex -y
+npx skills add PaidSync/paidsync-ads-skills --skill '*' -a claude-code -a codex -a cursor -a gemini-cli -y
 ```
+
+Claude Code reads them from `.claude/skills/`; Codex, Cursor and Gemini CLI read `.agents/skills/`. Add `-g` to install them for every project.
 
 Other ways:
 
 - **claude.ai**: run `scripts/package-claude-zips.sh` to make one zip per skill, then go to Customize > Skills, click +, choose Create skill, then Upload a skill. Code execution must be on in Settings > Capabilities.
 - **Claude Code by hand**: copy a folder from `skills/` into `.claude/skills/` in your project, or `~/.claude/skills/` for every project.
-- **Codex by hand**: copy a folder into `.agents/skills/` in your project, or `~/.agents/skills/`.
+- **Codex, Cursor or Gemini CLI by hand**: copy a folder into `.agents/skills/` in your project, or `~/.agents/skills/`.
+
+Then ask in plain words, for example "Where am I wasting money? The exports are in exports/". The agent picks the skill.
 
 ## The skills
 
-- [`ad-waste-finder`](skills/ad-waste-finder/SKILL.md): ranks the spend that brought nothing back, in dollars, with paste-ready negatives and pauses.
-- [`search-terms-cleanup`](skills/search-terms-cleanup/SKILL.md): sorts a search terms report into searches to block, to watch and to turn into keywords.
-- [`ads-results-recap`](skills/ads-results-recap/SKILL.md): writes a one-screen results recap across platforms for an owner, a boss or a client.
-- [`ads-drop-diagnosis`](skills/ads-drop-diagnosis/SKILL.md): explains why results dropped or cost per result rose, split into traffic, conversion rate and click cost.
-- [`google-ads-audit`](skills/google-ads-audit/SKILL.md): a health check of a Google Ads or Microsoft Advertising account, each finding scored Keep, Fix, Test or Check first.
-- [`meta-ads-audit`](skills/meta-ads-audit/SKILL.md): a health check of Facebook and Instagram ads, with a screen for ads that may be tiring.
-- [`conversion-tracking-check`](skills/conversion-tracking-check/SKILL.md): finds why GA4 and the ad platforms count conversions differently, and which gaps are real.
-- [`tag-manager-audit`](skills/tag-manager-audit/SKILL.md): reviews a Tag Manager container export for tags on the wrong trigger, double counting and missing consent settings.
-- [`ad-copy-writer`](skills/ad-copy-writer/SKILL.md): writes new ad copy from what already works, every line counted against the platform's limit.
-- [`ad-budget-pacing`](skills/ad-budget-pacing/SKILL.md): projects where spend lands by month end and proposes daily budget moves to stay on target.
+| Skill | Ask | What you get | Example |
+|---|---|---|---|
+| [`ad-waste-finder`](skills/ad-waste-finder/SKILL.md) | "Where am I wasting money?" | Spend that brought nothing back, ranked in dollars, with paste-ready negatives and pauses | [example](examples/ad-waste-finder.md) |
+| [`search-terms-cleanup`](skills/search-terms-cleanup/SKILL.md) | "Clean up my search terms" | Every search sorted into block, watch or add as a keyword, with each negative tested against your converting searches | [example](examples/search-terms-cleanup.md) |
+| [`google-ads-audit`](skills/google-ads-audit/SKILL.md) | "Audit my Google Ads account" | A health check of Google Ads or Microsoft Advertising, each finding marked Keep, Fix, Test or Check first | [example](examples/google-ads-audit.md) |
+| [`meta-ads-audit`](skills/meta-ads-audit/SKILL.md) | "Audit my Meta ads" or "Are my ads tired?" | A Facebook and Instagram health check with a creative fatigue screen: which ads are slipping, by how much, and which to refresh first | [example](examples/meta-ads-audit.md) |
+| [`conversion-tracking-check`](skills/conversion-tracking-check/SKILL.md) | "Why does GA4 show fewer conversions than Google Ads?" | Which gaps between GA4 and the ad platforms are real and which come from counting rules | [example](examples/conversion-tracking-check.md) |
+| [`tag-manager-audit`](skills/tag-manager-audit/SKILL.md) | "Check my GTM container" | Tags on the wrong trigger, double counting and missing consent settings in a Tag Manager export | [example](examples/tag-manager-audit.md) |
+| [`ads-drop-diagnosis`](skills/ads-drop-diagnosis/SKILL.md) | "Why did my results drop?" | The drop split into traffic, conversion rate and cost, then the likely cause named | [example](examples/ads-drop-diagnosis.md) |
+| [`ads-results-recap`](skills/ads-results-recap/SKILL.md) | "Write this month's ads report" | A one-screen report across platforms for an owner, a boss or a client | [example](examples/ads-results-recap.md) |
+| [`ad-budget-pacing`](skills/ad-budget-pacing/SKILL.md) | "Will we overspend this month?" | Where spend lands by month end and the daily budget moves that keep you on target | [example](examples/ad-budget-pacing.md) |
+| [`ad-copy-writer`](skills/ad-copy-writer/SKILL.md) | "Write new ads from what works" | New ad text built from what already wins in the account, every line counted against the platform limit | [example](examples/ad-copy-writer.md) |
 
 Each skill does one job. Where two sound close, this is how they split:
 
@@ -90,6 +96,12 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 Every skill here works from files and stays useful without anything else. If you would rather not export, want live numbers, or want the fixes made for you, PaidSync connects your ad accounts and tracking (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more) to Claude or ChatGPT. The skills then read the live data and make each change only after you approve it. PaidSync has a free plan and paid plans.
 
 To add it, search for PaidSync in Claude's connector directory or in ChatGPT's apps. When it is connected in your chat, the skills use it; without it, they work from your files.
+
+## Related guides
+
+- [Connect Google Ads to Claude](https://paidsync.ai/connect/google-ads-to-claude) and [to ChatGPT](https://paidsync.ai/connect/google-ads-to-chatgpt)
+- [Connect Meta Ads to Claude](https://paidsync.ai/connect/meta-ads-to-claude) and [to ChatGPT](https://paidsync.ai/connect/meta-ads-to-chatgpt)
+- [Ads MCP server setup for Claude, ChatGPT, Cursor, Claude Code and Codex](https://github.com/PaidSync/paidsync-mcp)
 
 ## Contributing
 
