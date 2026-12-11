@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "paidsync-ads-skills",
+  "description": "Free ads skills that audit and fix Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the files you export: wasted spend, search terms, conversion goals, call and offline conversions, cookie consent loss, location campaigns, agency weekly checks. Optional live data through the PaidSync connector.",
+  "version": "1.1.0",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=skills&utm_campaign=cursor-plugin",
+  "repository": "https://github.com/PaidSync/paidsync-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "meta-ads",
+    "ppc",
+    "ppc-audit",
+    "conversion-tracking",
+    "marketing",
+    "agent-skills"
+  ]
+}
