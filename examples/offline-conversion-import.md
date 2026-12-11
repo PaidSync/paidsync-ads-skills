@@ -25,9 +25,9 @@
 | No GCLID | 2 | £13,050 | BMS-10527, BMS-10557 | Can't be matched by click. Enhanced conversions for leads can match these by hashed email or phone |
 | Close date before lead date | 1 | £6,600 | BMS-10602 (lead 14 Oct, closed 5 Oct) | Correct the close date in the CRM |
 | No sale value | 1 | – | BMS-10603 | Fill in the value |
-| Duplicate | 1 | £6,350 | BMS-10846 (same GCLID and close date as BMS-10471) | Delete the second row in the CRM. BMS-10471 is in the file |
+| Possible duplicate | 1 | £6,350 | BMS-10846 (same GCLID and close date as BMS-10471, no separate order number) | Check it is the same sale, then delete the second row in the CRM. BMS-10471 is in the file |
 
-That means 24 real form sales (25 won rows less the duplicate), of which 11 can go up today.
+That means 24 real form sales if the duplicate is confirmed (25 won rows less one), of which 11 can go up today. The CRM shows lead dates, not click dates, so Google's upload results give the final word on each row.
 
 **Upload today:** BMS-10454 is ready but its lead came in between 8 and 14 September. Its click may cross the 90-day line within days.
 

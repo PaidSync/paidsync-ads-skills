@@ -9,7 +9,7 @@ metadata:
 
 # Lead-gen conversion goals
 
-Google bids on whatever the primary conversion actions call a result. When every action is primary, it learns from taps on a phone number, a GA4 copy of the same form and actions that never fire, as if each were a new customer. This skill makes the primary list match the leads the sales team actually works, removes double counting, and finds the cause when conversions fall while clicks hold.
+Google bids on the conversion goals each campaign uses, which by default are the account's primary actions. When every action is primary, it learns from taps on a phone number, a GA4 copy of the same form and actions that never fire, as if each were a new customer. This skill makes the primary list match the leads the sales team actually works, removes double counting, and finds the cause when conversions fall while clicks hold.
 
 Answer in the user's language.
 
@@ -35,6 +35,7 @@ Ask once, only for what is missing:
    - Primary: each real online lead the team works (the quote or call-back form when it is called back every time), calls from ads above a minimum length matched to a real sales call, and calls from the website's forwarding number above the same length. Later, closed sales sent back from the CRM.
    - Secondary: GA4 imports that copy a primary action, clicks on phone numbers, downloads, page and scroll events, and actions that never record.
    - One counting rule for leads: one per click.
+   - Before moving anything, check each campaign's goal settings (Campaign settings > Goals) and any custom goals: a campaign set to its own or a custom goal can still bid on an action marked secondary. Show the effect per campaign, not only for the account.
 7. **Prefer direct tags.** A Google Ads tag firing only on its own outcome (its own thank-you event, not a page several forms share), with a unique transaction ID and consent mode respected, is cleaner than a GA4 import. Create a new tag as secondary, compare it for two weeks against the old action and the real count, then swap.
 8. **Show the effect.** Add up, with code, what the Conversions column counted and what the target list would have counted over the same weeks, and the cost per conversion both ways. The reported number goes down because duplicates and taps are gone; give the user one sentence to say this to their boss or client before the change.
 

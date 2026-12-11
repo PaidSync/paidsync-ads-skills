@@ -9,7 +9,7 @@ metadata:
 
 # Sister sites overlap
 
-When one owner runs several sites on the same searches, one of two things happens. Google treats them as one business and holds some of their ads back, which also carries a policy risk. Or it does not link them, and the sites raise each other's cost per click for a customer the group would have won anyway. Either way each account's bidding learns from only part of the group's data. This skill measures the overlap from the exports and splits the searches so each one has a single owner site.
+When one owner runs several sites on the same searches, one of two things happens. Google treats them as one business and holds some of their ads back, which also carries a policy risk. Or it does not link them, and the sites may raise each other's cost per click for a customer the group would have won anyway. Either way each account's bidding learns from only part of the group's data. This skill measures the overlap from the exports and splits the searches so each one has a single owner site.
 
 Answer in the user's language.
 
@@ -34,8 +34,8 @@ Ask once, only for what is missing:
    - **By region**: each site owns its regions.
    - **Main site**: one site owns all generic searches, the others bid only on their own brand name.
 6. **Enforce it.** One negative keyword list per site holding the searches it gives away, phrase match for themes, applied to that site's campaigns in the shared area. Each sister brand name goes into the other site's list unless the owner wants brand defence. Before listing a negative, test it against every search that site keeps and that converted, and against its campaigns outside the shared area; drop it where it would block something that does not compete. When a list would block everything a campaign buys, propose pausing that campaign instead (pause, never delete).
-7. **Policy.** Google's unfair advantage policy says, in plain words, that one business may not show more than one ad in the same auction through several accounts or sites it controls, with narrow exceptions. Whether these sites count as one business and what is allowed is Google's call: send that question to the user's Google representative and never assume the answer either way.
-8. **Check after 2 weeks.** Overlap rate with the sister domain should fall, shared-search spend should fall, and cost per click on the searches each site kept should drop. Each site's conversions in its own groups should hold; show them side by side.
+7. **Policy.** Google's unfair advantage policy, in plain words, limits showing more than one ad for the same business, app or site in a single ad location through several accounts or sites it controls, with narrow exceptions; read the current wording before relying on it. Whether these sites count as one business and what is allowed is Google's call: send that question to the user's Google representative and never assume the answer either way.
+8. **Check after 2 weeks.** Overlap rate with the sister domain should fall, shared-search spend should fall, and cost per click on the searches each site kept may drop. The exports show the overlap, not what the price would have been without it, so treat any saving as a result to measure, never a promise. Each site's conversions in its own groups should hold; show them side by side.
 
 ## Output
 

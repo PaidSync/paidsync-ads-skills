@@ -37,7 +37,7 @@ If the shop's own orders are missing, say the answer can only show that the ad p
 5. **Size it.**
    - Consent rate before and after: accept all divided by banner views. Show reject all, custom and no action as shares too. The export does not say which purposes a custom choice allowed, so treat custom as unknown. When tags wait for consent, no action counts as no.
    - Share now unobserved: 1 minus (conversions per 100 shop orders after, divided by the same before). Do the same for GA4.
-   - Conversions not seen: shop orders after multiplied by the before ratio, minus the conversions Google Ads counted. Give it per day and for the period, with conversion value the same way.
+   - Conversions not seen (an estimate at the before rate, not a measurement): shop orders after multiplied by the before ratio, minus the conversions Google Ads counted. Where the account separates observed and modelled conversions, show both; modelling already fills part of the gap. Give it per day and for the period, with conversion value the same way.
    - Cross-check: the fall in the observed share should be close to the fall in the consent rate. If Google Ads lost much more than consent explains, something else broke too; say so.
 6. **Check the consent set-up.** From the Tag Manager file, or what the user says:
    - **The four signals.** Defaults for ad_storage, analytics_storage, ad_user_data and ad_personalization must be set before any tag fires (on the Consent Initialization trigger) and updated when the visitor chooses. Google needs all four for visitors from the EEA and the UK; when ad_user_data or ad_personalization is missing, Google may not use that traffic for ad measurement and audiences.

@@ -26,6 +26,8 @@ As a Claude Code plugin (all skills, updated with the repo):
 /plugin install paidsync-ads-skills --marketplace PaidSync/paidsync-ads-skills
 ```
 
+On older Claude Code versions, add the marketplace first: `/plugin marketplace add PaidSync/paidsync-ads-skills`, then `/plugin install paidsync-ads-skills@paidsync-ads-skills`.
+
 As a Gemini CLI extension:
 
 ```bash
