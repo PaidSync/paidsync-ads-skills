@@ -1,0 +1,26 @@
+Campaign,Targeted location,Target type,Radius (mi),Location option
+Search | Plumber | Leeds,"25 mi around Unit 4 Harbour Yard, Leeds",Radius,25,Presence: people in or regularly in your locations
+Search | Plumber | Bradford,"Bradford, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Wakefield,"Wakefield, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Huddersfield,"Huddersfield, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Halifax,"Halifax, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | York,"York, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Harrogate,"Harrogate, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Hull,"Hull, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Sheffield,"Sheffield, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Rotherham,"Rotherham, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Doncaster,"Doncaster, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Barnsley,"Barnsley, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Manchester,"20 mi around Unit 1 Canal Works, Manchester",Radius,20,Presence: people in or regularly in your locations
+Search | Plumber | Salford,"Salford, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Stockport,"Stockport, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Bolton,"Bolton, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Oldham,"Oldham, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Rochdale,"Rochdale, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Wigan,"Wigan, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Liverpool,"15 mi around 14 Example Quay, Liverpool",Radius,15,Presence: people in or regularly in your locations
+Search | Plumber | Birkenhead,"Birkenhead, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Warrington,"Warrington, England, United Kingdom",City,,"Presence or interest: people in, regularly in, or interested in your locations"
+Search | Plumber | Preston,"Preston, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Plumber | Blackburn,"Blackburn, England, United Kingdom",City,,Presence: people in or regularly in your locations
+Search | Brand | Harbourline,United Kingdom,Country,,Presence: people in or regularly in your locations

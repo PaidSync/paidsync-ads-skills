@@ -1,6 +1,6 @@
 # Free Google Ads and Meta Ads skills for Claude Code, Codex, Cursor and claude.ai
 
-Ten free PPC skills that audit Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, budget pacing and a results report. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
+Eighteen free PPC skills that audit and fix Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing and a results report. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
 
 They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill are in this repo, so you can see the result before you install anything.
 
@@ -12,13 +12,25 @@ One command, from the folder you work in:
 npx skills add PaidSync/paidsync-ads-skills
 ```
 
-Pick skills and agents when asked, or install all ten for every agent in one go:
+Pick skills and agents when asked, or install them all for every agent in one go:
 
 ```bash
 npx skills add PaidSync/paidsync-ads-skills --skill '*' -a claude-code -a codex -a cursor -a gemini-cli -y
 ```
 
 In a project, Claude Code reads them from `.claude/skills/`; Codex, Cursor and Gemini CLI read `.agents/skills/`. Add `-g` to install them for every project.
+
+As a Claude Code plugin (all skills, updated with the repo):
+
+```
+/plugin install paidsync-ads-skills --marketplace PaidSync/paidsync-ads-skills
+```
+
+As a Gemini CLI extension:
+
+```bash
+gemini extensions install https://github.com/PaidSync/paidsync-ads-skills
+```
 
 Other ways:
 
@@ -42,6 +54,14 @@ Then ask in plain words, for example "Where am I wasting money? The exports are 
 | [`ads-results-recap`](skills/ads-results-recap/SKILL.md) | "Write this month's ads report" | A one-screen report across platforms for an owner, a boss or a client | [example](examples/ads-results-recap.md) |
 | [`ad-budget-pacing`](skills/ad-budget-pacing/SKILL.md) | "Will we overspend this month?" | Where spend lands by month end and the daily budget moves that keep you on target | [example](examples/ad-budget-pacing.md) |
 | [`ad-copy-writer`](skills/ad-copy-writer/SKILL.md) | "Write new ads from what works" | New ad text built from what already wins in the account, every line counted against the platform limit | [example](examples/ad-copy-writer.md) |
+| [`geo-campaign-consolidation`](skills/geo-campaign-consolidation/SKILL.md) | "We have a campaign per town, should we merge them?" | How thin each campaign's data is, a portfolio bid strategy quick win, then a paused pilot region with its budget, bid target and a 2 to 3 week scorecard | [example](examples/geo-campaign-consolidation.md) |
+| [`multi-location-ads`](skills/multi-location-ads/SKILL.md) | "Which of our branches are working?" | Results per town and branch against your cost target with sample-size warnings, spend where no branch serves, overlapping targets, and missing or wrong call and location assets | [example](examples/multi-location-ads.md) |
+| [`sister-sites-overlap`](skills/sister-sites-overlap/SKILL.md) | "Are our two brands bidding against each other?" | The searches both of your sites buy, the spend exposed, which site should own each group of searches, and a negative list per site | [example](examples/sister-sites-overlap.md) |
+| [`lead-gen-conversion-goals`](skills/lead-gen-conversion-goals/SKILL.md) | "Which conversions should Google bid on?" | For businesses that close sales by phone: which conversion actions are primary and which secondary, with duplicates, phone taps and dead actions found and the before and after count | [example](examples/lead-gen-conversion-goals.md) |
+| [`phone-call-conversions`](skills/phone-call-conversions/SKILL.md) | "Are my call conversions right?" | Which calls count, the call length set from your real sales calls, missed and out-of-hours calls, and the calls that became sales ready to import | [example](examples/phone-call-conversions.md) |
+| [`offline-conversion-import`](skills/offline-conversion-import/SKILL.md) | "Send our closed sales back to Google Ads" | A checked upload file built from your CRM export, with every held row and the reason, plus the import action set-up | [example](examples/offline-conversion-import.md) |
+| [`cookie-consent-loss`](skills/cookie-consent-loss/SKILL.md) | "Did our new cookie banner cut our conversions?" | Whether the drop is lost measurement or lost sales, how much Google Ads and GA4 no longer see, the consent mode set-up and the fixes in order | [example](examples/cookie-consent-loss.md) |
+| [`agency-weekly-check`](skills/agency-weekly-check/SKILL.md) | "Which clients need me this week?" | Every client account in one table ranked Act today, This week, Watch or Fine, with the number behind each call and a sentence to send each flagged client | [example](examples/agency-weekly-check.md) |
 
 Each skill does one job. Where two sound close, this is how they split:
 
@@ -49,6 +69,10 @@ Each skill does one job. Where two sound close, this is how they split:
 - "Why did results drop?": `ads-drop-diagnosis`. "How did we do this month?": `ads-results-recap`.
 - "Do my conversion numbers add up across GA4 and the ad platforms?": `conversion-tracking-check`. "Is my Tag Manager container set up right?": `tag-manager-audit`.
 - "Audit my account": `google-ads-audit` or `meta-ads-audit`, by platform.
+- "Which conversions should count as leads?": `lead-gen-conversion-goals`. "Which calls should count, and how long?": `phone-call-conversions`. "Send our CRM sales back to Google": `offline-conversion-import`.
+- "Conversions fell after our cookie banner change, but sales did not": `cookie-consent-loss`. Conversions fell and clicks fell too: `ads-drop-diagnosis`.
+- "Should we merge our town campaigns?": `geo-campaign-consolidation`. "How is each branch or town doing?": `multi-location-ads`. "Do our own sites bid against each other?": `sister-sites-overlap`.
+- "Which of my clients need me this week?": `agency-weekly-check`. "Write this month's report for one client": `ads-results-recap`.
 
 If an agent picks the wrong one, name the skill in your question.
 
@@ -77,7 +101,7 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 > - **Brand | Search:** `login`, `"sign in"`, `support`. These cover $196.31.
 > - **Competitors** (only if you keep the campaign): `login`, `"customer service"`, `support`. These cover $364.20.
 
-(Shortened. Every number above was checked against the sample files. The full answer and the other nine are in [`examples/`](examples/).)
+(Shortened. Every number above was checked against the sample files. The full answer and one for every other skill are in [`examples/`](examples/).)
 
 ## How the skills judge
 
@@ -89,18 +113,23 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 
 ## Try it on sample data
 
-`samples/` holds made-up exports for Brindlecrew, a fictional crew scheduling app, in each platform's download layout: Google Ads, Meta, LinkedIn, GA4 and Tag Manager. No real company, person or account is in them. See [`samples/README.md`](samples/README.md) for what each file is.
+`samples/` holds made-up exports in each platform's download layout: Brindlecrew, a fictional crew scheduling app (Google Ads, Meta, LinkedIn, GA4 and Tag Manager), plus a home services group with a sister brand, a solar installer that sells by phone, an online shop with a new cookie banner and an agency with eight clients. No real company, person or account is in them. See [`samples/README.md`](samples/README.md) for what each file is.
 
-## Live accounts with PaidSync (optional)
+## Do it live with PaidSync (optional)
 
-Every skill here works from files and stays useful without anything else. If you would rather not export, want live numbers, or want the fixes made for you, PaidSync connects your ad accounts and tracking (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more) to Claude or ChatGPT. The skills then read the live data and make each change only after you approve it. PaidSync has a free plan and paid plans.
+Every skill here works from files and stays useful without anything else. Each one ends with an optional "Do it live" step: if you would rather not export, want live numbers, or want the fixes made for you, connect PaidSync and the same skill reads your ad accounts and tracking directly (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more). It shows every change as a preview and makes it only after you approve it. PaidSync has a free plan and paid plans.
 
-To add it, search for PaidSync in Claude's connector directory or in ChatGPT's apps. When it is connected in your chat, the skills use it; without it, they work from your files.
+- **Claude (web, desktop or mobile):** Customize, then Connectors, click +, search PaidSync and click Connect.
+- **ChatGPT:** open Plugins in the sidebar and search PaidSync.
+- **Claude Code, Codex, Cursor or any MCP client:** add `https://mcp.paidsync.ai/mcp`, for example `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp` or `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`.
+- **Setup guide for every assistant:** [paidsync.ai/connect](https://paidsync.ai/connect?utm_source=skills&utm_campaign=readme)
+
+When PaidSync is connected in your chat, the skills use it; without it, they work from your files.
 
 ## Related guides
 
-- [Connect Google Ads to Claude](https://paidsync.ai/connect/google-ads-to-claude) and [to ChatGPT](https://paidsync.ai/connect/google-ads-to-chatgpt)
-- [Connect Meta Ads to Claude](https://paidsync.ai/connect/meta-ads-to-claude) and [to ChatGPT](https://paidsync.ai/connect/meta-ads-to-chatgpt)
+- [Connect Google Ads to Claude](https://paidsync.ai/connect/google-ads-to-claude?utm_source=skills&utm_campaign=readme) and [to ChatGPT](https://paidsync.ai/connect/google-ads-to-chatgpt?utm_source=skills&utm_campaign=readme)
+- [Connect Meta Ads to Claude](https://paidsync.ai/connect/meta-ads-to-claude?utm_source=skills&utm_campaign=readme) and [to ChatGPT](https://paidsync.ai/connect/meta-ads-to-chatgpt?utm_source=skills&utm_campaign=readme)
 - [Ads MCP server setup for Claude, ChatGPT, Cursor, Claude Code and Codex](https://github.com/PaidSync/paidsync-mcp)
 
 ## Contributing

@@ -1,0 +1,28 @@
+Campaign report
+"September 1, 2026 - November 30, 2026"
+Campaign,Campaign state,Campaign type,Bid strategy type,Budget,Currency code,Impr.,Clicks,Cost,Conversions,Search impr. share,Search lost IS (budget)
+Search | Plumber | Leeds,Enabled,Search,Target CPA,45.00,GBP,9640,812,3890.40,58.00,38.20%,4.10%
+Search | Plumber | Bradford,Enabled,Search,Maximize conversions,15.00,GBP,3010,236,1180.55,13.00,29.40%,12.40%
+Search | Plumber | Wakefield,Enabled,Search,Maximize conversions,12.00,GBP,2460,181,902.30,9.00,33.10%,3.20%
+Search | Plumber | Huddersfield,Enabled,Search,Maximize conversions,12.00,GBP,2210,172,845.10,11.00,34.60%,2.80%
+Search | Plumber | Halifax,Enabled,Search,Maximize conversions,10.00,GBP,1530,109,561.75,4.00,36.90%,0.00%
+Search | Plumber | York,Enabled,Search,Maximize conversions,15.00,GBP,3120,248,1240.80,17.00,35.20%,5.60%
+Search | Plumber | Harrogate,Enabled,Search,Maximize conversions,10.00,GBP,1100,74,402.20,3.00,41.30%,0.00%
+Search | Plumber | Hull,Enabled,Search,Maximize conversions,15.00,GBP,2870,221,1105.35,8.00,31.80%,6.30%
+Search | Plumber | Sheffield,Enabled,Search,Maximize conversions,25.00,GBP,5880,497,2250.95,52.00,27.10%,31.60%
+Search | Plumber | Rotherham,Enabled,Search,Maximize conversions,10.00,GBP,1990,158,760.40,10.00,33.40%,4.20%
+Search | Plumber | Doncaster,Enabled,Search,Maximize conversions,12.00,GBP,2560,199,980.25,12.00,32.70%,5.10%
+Search | Plumber | Barnsley,Enabled,Search,Maximize conversions,10.00,GBP,1820,141,690.60,7.00,35.50%,1.90%
+Search | Plumber | Manchester,Enabled,Search,Target CPA,50.00,GBP,10950,829,4212.70,41.00,30.60%,0.80%
+Search | Plumber | Salford,Enabled,Search,Maximize conversions,12.00,GBP,1700,128,640.30,6.00,34.20%,1.10%
+Search | Plumber | Stockport,Enabled,Search,Maximize conversions,15.00,GBP,2640,203,1010.85,13.00,32.90%,3.40%
+Search | Plumber | Bolton,Enabled,Search,Maximize conversions,12.00,GBP,2150,165,820.20,9.00,33.60%,2.20%
+Search | Plumber | Oldham,Enabled,Search,Maximize conversions,10.00,GBP,1560,117,590.45,5.00,35.80%,0.00%
+Search | Plumber | Rochdale,Paused,Search,Maximize conversions,10.00,GBP,820,61,310.60,1.00,30.10%,8.70%
+Search | Plumber | Wigan,Enabled,Search,Maximize conversions,10.00,GBP,1690,130,655.15,6.00,34.70%,1.40%
+Search | Plumber | Liverpool,Enabled,Search,Maximize conversions,30.00,GBP,6700,556,2640.90,44.00,28.30%,22.30%
+Search | Plumber | Birkenhead,Enabled,Search,Maximize conversions,10.00,GBP,1620,123,610.70,7.00,36.10%,0.60%
+Search | Plumber | Warrington,Enabled,Search,Maximize conversions,12.00,GBP,3450,220,1120.40,5.00,22.40%,9.80%
+Search | Plumber | Preston,Enabled,Search,Maximize conversions,15.00,GBP,2700,209,1030.55,14.00,33.30%,4.80%
+Search | Plumber | Blackburn,Enabled,Search,Maximize conversions,10.00,GBP,1850,142,705.30,6.00,34.90%,1.30%
+Search | Brand | Harbourline,Enabled,Search,Target impression share,20.00,GBP,1980,640,512.40,71.00,91.40%,0.00%

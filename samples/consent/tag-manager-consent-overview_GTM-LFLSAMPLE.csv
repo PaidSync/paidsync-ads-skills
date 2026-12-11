@@ -1,0 +1,9 @@
+Tag name,Tag type,Firing trigger,Consent defaults set,Built-in consent checks,Additional consent required,Include user-provided data,Paused
+Cookiebar CMP - Consent defaults,Consent platform template (Cookiebar),Consent Initialization - All Pages,ad_storage: denied; analytics_storage: denied (all regions),Not applicable,Not applicable,Not applicable,No
+Google tag - G-LFLSAMPLE1,Google tag,Initialization - All Pages,,"ad_storage, ad_user_data, ad_personalization, analytics_storage",analytics_storage,Not applicable,No
+Conversion Linker,Conversion Linker,All Pages,,ad_storage,ad_storage,Not applicable,No
+Google Ads - Purchase,Google Ads Conversion Tracking,Custom Event - purchase,,"ad_storage, ad_user_data, ad_personalization",ad_storage,No,No
+GA4 - purchase,Google Analytics: GA4 Event,Custom Event - purchase,,"ad_storage, ad_user_data, ad_personalization, analytics_storage",analytics_storage,Not applicable,No
+Google Ads - Remarketing,Google Ads Remarketing,All Pages,,"ad_storage, ad_user_data, ad_personalization",ad_storage,Not applicable,No
+Meta Pixel - base,Custom HTML,All Pages,,None,ad_storage,Not applicable,No
+Meta Pixel - Purchase,Custom HTML,Custom Event - purchase,,None,ad_storage,Not applicable,No
