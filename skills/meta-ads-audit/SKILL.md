@@ -40,6 +40,7 @@ Ask once for what is missing:
    - An ad read as slipping while frequency is still low, or that ran only a few days, is **Check first**: delivery may simply have been limited.
    - Patterns seen in three ads or fewer are an early signal, not a conclusion.
    - Never call an ad fatigued as a verdict; say what moved and by how much.
+   - Results from the last few days can still arrive (the attribution window is up to 7 days after a click). Leave the last 7 days out of a cost per result comparison, or say the recent half may still rise in results.
    - Daily exports give frequency per day only; say "average daily frequency" and never add daily reach or frequency across days. Work CTR, CPM and cost per result from summed spend, impressions, clicks and results, not from averaged daily rates.
    - End the screen with a **refresh order**: the ads read as Needs a look, then Slipping, each sorted by its spend in the last 7 days, with the step from rule 7 for each.
 7. **Replacement before pause.** Never propose pausing the last active ad in an ad set. Adding a new ad and editing a running one can both send an ad set back into learning, so treat either as a test, change one thing at a time, and time it for a quiet stretch.

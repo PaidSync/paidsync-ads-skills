@@ -34,6 +34,8 @@
 | Static \| Switch your crew in a day (Lookalike) | **Holding** on delivery | CPM and click rate moved by less than 4%. It has no purchases, so I can't judge it on results. |
 | Video \| Owner story 30s (Lookalike) | **Holding** on delivery | Click rate is the lowest in the account (0.86%) and fell 5%. It has no purchases. |
 
+**Refresh order:** 1. Video | Crew chaos 15s (Needs a look, the most spend in the last 7 days of any Interests ad). No other ad is Slipping or Needs a look, so nothing else is due for a refresh yet. The last 7 days can still gain sign-ups under the 7-day click window, so its latest cost per sign-up may come down a little.
+
 Only Crew chaos is slipping, so this is a signal about one ad, not a pattern across the account. Its second half is still under $80 per sign-up overall, but the trend points over $80.
 
 ## Top fixes

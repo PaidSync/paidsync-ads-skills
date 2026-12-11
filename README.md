@@ -18,13 +18,13 @@ Pick skills and agents when asked, or install all ten for every agent in one go:
 npx skills add PaidSync/paidsync-ads-skills --skill '*' -a claude-code -a codex -a cursor -a gemini-cli -y
 ```
 
-Claude Code reads them from `.claude/skills/`; Codex, Cursor and Gemini CLI read `.agents/skills/`. Add `-g` to install them for every project.
+In a project, Claude Code reads them from `.claude/skills/`; Codex, Cursor and Gemini CLI read `.agents/skills/`. Add `-g` to install them for every project.
 
 Other ways:
 
 - **claude.ai**: run `scripts/package-claude-zips.sh` to make one zip per skill, then go to Customize > Skills, click +, choose Create skill, then Upload a skill. Code execution must be on in Settings > Capabilities.
 - **Claude Code by hand**: copy a folder from `skills/` into `.claude/skills/` in your project, or `~/.claude/skills/` for every project.
-- **Codex, Cursor or Gemini CLI by hand**: copy a folder into `.agents/skills/` in your project, or `~/.agents/skills/`.
+- **Codex, Cursor or Gemini CLI by hand**: copy a folder into `.agents/skills/` in your project. For every project, use `~/.agents/skills/` (Codex), `~/.cursor/skills/` (Cursor) or `~/.gemini/skills/` (Gemini CLI).
 
 Then ask in plain words, for example "Where am I wasting money? The exports are in exports/". The agent picks the skill.
 
