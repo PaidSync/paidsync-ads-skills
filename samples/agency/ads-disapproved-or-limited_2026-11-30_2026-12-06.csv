@@ -1,0 +1,12 @@
+Ad report
+"November 30, 2026 - December 6, 2026"
+Account,Customer ID,Campaign,Ad group,Ad ID,Ad type,Ad status,Approval status,Policy details,Impr.,Clicks
+Fernvale Outdoor,000-000-1106,Search | Knives & Multitools,Pocket Knives,712004810021,Responsive search ad,Enabled,Disapproved,Dangerous products or services (Weapons),0,0
+Fernvale Outdoor,000-000-1106,Search | Knives & Multitools,Pocket Knives,712004810022,Responsive search ad,Enabled,Disapproved,Dangerous products or services (Weapons),0,0
+Fernvale Outdoor,000-000-1106,Search | Knives & Multitools,Fixed Blade Knives,712004810031,Responsive search ad,Enabled,Disapproved,Dangerous products or services (Weapons),0,0
+Fernvale Outdoor,000-000-1106,Search | Knives & Multitools,Fixed Blade Knives,712004810032,Responsive search ad,Enabled,Disapproved,Dangerous products or services (Weapons),0,0
+Fernvale Outdoor,000-000-1106,Search | Knives & Multitools,Multitools,712004810041,Responsive search ad,Enabled,Disapproved,Dangerous products or services (Weapons),0,0
+Fernvale Outdoor,000-000-1106,Search | Camping Stoves,Backpacking Stoves,712004820011,Responsive search ad,Enabled,Disapproved,Destination not working,0,0
+Larkspur Dental,000-000-1101,Search | Implants,Dental Implants,712001110011,Responsive search ad,Enabled,Approved (limited),Health in personalized advertising,4120,262
+Larkspur Dental,000-000-1101,Search | Invisalign,Clear Aligners,712001110021,Responsive search ad,Enabled,Approved (limited),Health in personalized advertising,2875,171
+Riverside Pet Supplies,000-000-1107,Search | Brands,Flea Treatment Brands,712007710011,Responsive search ad,Enabled,Approved (limited),Trademarks in ad text,1930,58

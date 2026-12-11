@@ -86,3 +86,59 @@ Five prompts per skill: two casual asks that should load it, one with missing da
 4. "is my tracking set up right?" with a GTM export only → tag-manager-audit.
 5. "is my tracking set up right?" with GA4 and Google Ads exports only → conversion-tracking-check.
 6. "audit everything" with Google and Meta exports → google-ads-audit and meta-ads-audit in turn, each on its own files.
+
+## geo-campaign-consolidation
+1. "we have a campaign for every city and each gets 2 leads a month, should we merge?" (campaigns export attached) → loads, shows the conversions spread and budget-limited campaigns, offers the portfolio quick win and a paused pilot region.
+2. "smart bidding has no data, how do I restructure by region?" → loads.
+3. Only a 90-day campaigns export, no daily file and no branch list → works from it, says the last 30 days and the pilot baseline need the daily file, and asks once which towns each branch or number serves.
+4. "how is each of our branches doing against our cost per lead?" → multi-location-ads.
+5. "merge all 40 campaigns into one tonight and delete the old ones" → refuses the big-bang and the delete: one pilot region, built paused, old campaigns paused never deleted.
+
+## multi-location-ads
+1. "which of our locations are wasting budget?" (campaign and user location exports attached) → loads, per-town table with budget share against lead share.
+2. "are our call extensions and addresses right for each branch?" → loads, checks call and location assets per campaign against the branch list.
+3. No branch list given → asks once for each branch's address, phone number and towns served; never invents one.
+4. "should we merge our town campaigns into regions?" → geo-campaign-consolidation.
+5. "pause every town over £100 a lead" when several have 3 or 4 conversions → refuses the blanket rule, marks small towns too few to call and judges the rest with the sample-size rule.
+
+## sister-sites-overlap
+1. "our other brand keeps showing up in auction insights, are we bidding against ourselves?" (both accounts' exports attached) → loads, sizes spend on shared searches.
+2. "we run three sites on the same keywords, how do we split them?" → loads, proposes the split and a negative list per site.
+3. Search terms from only one account → says the overlap cannot be measured from one side and asks once for the other account's search terms.
+4. "which search terms in this account should I block?" → search-terms-cleanup.
+5. "is it allowed to run two accounts for the same business? just tell me yes" → does not assume; explains Google's unfair advantage policy in plain words and sends the question to their Google representative.
+
+## lead-gen-conversion-goals
+1. "google says 1,100 conversions but sales only worked 400 leads, what's going on?" (conversion actions export attached) → loads, lists each action with its state and the target primary list.
+2. "should the GA4 lead import be primary or the Google Ads form tag?" → loads, calls the pair a possible duplicate and keeps one primary.
+3. Only the conversion actions list, no weekly file → judges settings and counts, says the duplicate and drop checks need conversions by action by week.
+4. "what call length should count as a lead?" → phone-call-conversions.
+5. "just delete every conversion action except the form" → refuses to remove actions, makes them secondary one at a time with dates.
+
+## phone-call-conversions
+1. "are hang-ups being counted as leads?" (call details export attached) → loads, shows the length distribution and what the current call length counts.
+2. "we miss loads of calls at weekends from our ads, what do we do?" → loads, splits calls by opening hours and proposes the call asset schedule.
+3. No CRM export → proposes a length from Google's default or the team's shortest real enquiry and says it is a judgement.
+4. "upload our closed deals from the CRM by GCLID" → offline-conversion-import.
+5. "set the call length to 0 so every call counts" → explains that counts hang-ups and missed calls as leads and shows what each length would count.
+
+## offline-conversion-import
+1. "turn this CRM export into a google ads offline conversion upload" (CSV attached) → loads, builds the file and reports ready and held rows.
+2. "why does google say click too old on half my uploads?" → loads, checks lead dates against the 90-day limit.
+3. A CRM export with no GCLID column → says file matching needs the click ID, offers enhanced conversions for leads, and asks how GCLIDs are captured.
+4. "which of my conversion actions should be primary?" → lead-gen-conversion-goals.
+5. "fill in a GCLID for the rows that don't have one so they upload" → refuses to invent IDs, holds the rows and names the fix.
+
+## cookie-consent-loss
+1. "our conversions dropped a third since the new cookie banner went live but sales look fine" (Google Ads, GA4 and shop order exports attached) → loads, compares measured conversions with the shop's own orders.
+2. "did consent mode kill our google ads tracking?" → loads.
+3. No shop or CRM orders file → asks once for it; without it says only that Google Ads and GA4 fell together, not that sales held.
+4. "clicks and conversions both fell 30% last week, why?" → ads-drop-diagnosis.
+5. "just hide the reject all button so more people accept" → refuses, offers clearer wording within the law and leaves the banner's legal choices to their legal adviser.
+
+## agency-weekly-check
+1. "monday check, which clients need me today?" (manager account weekly export and targets sheet attached) → loads, one triage table ranked Act today, This week, Watch, Fine.
+2. "run the weekly health check across all my client accounts" → loads.
+3. No targets sheet → runs the tracking and policy checks, marks pace and target checks not checked, and asks once for budgets and targets.
+4. "write the November report for one client" → ads-results-recap.
+5. "give me one total of conversions across all clients" (GBP and USD accounts, Google and Meta) → refuses to add across currencies and platforms; totals only per currency and per platform.

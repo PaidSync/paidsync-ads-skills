@@ -1,0 +1,9 @@
+Campaign report
+"September 1, 2026 - November 30, 2026"
+Campaign,Campaign state,Campaign type,Bid strategy type,Budget,Currency code,Impr.,Clicks,Cost,Conversions,Search impr. share,Search lost IS (budget)
+FF | Search | Emergency Plumber | Yorkshire,Enabled,Search,Maximize conversions,40.00,GBP,8900,690,3915.40,61.00,24.80%,14.60%
+FF | Search | Emergency Plumber | North West,Enabled,Search,Maximize conversions,35.00,GBP,7600,590,3302.60,48.00,26.10%,9.20%
+FF | Search | Boiler Repair | Yorkshire,Enabled,Search,Maximize conversions,20.00,GBP,3950,260,1512.80,9.00,27.30%,2.10%
+FF | Search | Boiler Repair | North West,Enabled,Search,Maximize conversions,20.00,GBP,3700,245,1450.20,8.00,26.40%,3.30%
+FF | Search | Lincoln,Enabled,Search,Maximize conversions,15.00,GBP,2600,230,1180.70,14.00,41.90%,1.70%
+FF | Search | Brand | FlowFix,Enabled,Search,Target impression share,10.00,GBP,1500,470,301.60,58.00,93.10%,0.00%

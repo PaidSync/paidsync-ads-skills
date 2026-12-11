@@ -1,0 +1,8 @@
+{
+  "name": "paidsync-ads-skills",
+  "owner": { "name": "PaidSync", "email": "support@paidsync.ai", "url": "https://paidsync.ai" },
+  "description": "PaidSync's free ads skills for Claude Code and Codex.",
+  "plugins": [
+    { "name": "paidsync-ads-skills", "source": "./", "description": "Free ads skills that work from your exports: wasted spend, audits, conversion tracking and goals, budget pacing, location campaigns.", "category": "marketing" }
+  ]
+}

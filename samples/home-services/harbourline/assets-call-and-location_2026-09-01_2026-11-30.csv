@@ -1,0 +1,50 @@
+Asset report
+"September 1, 2026 - November 30, 2026"
+Asset,Asset type,Level,Campaign,Status,Impr.,Clicks
+01632 960100,Call,Campaign,Search | Plumber | Leeds,Enabled,5977,73
+"Harbourline Home Services, Unit 4 Harbour Yard, Leeds",Location,Campaign,Search | Plumber | Leeds,Enabled,3952,24
+"Harbourline Home Services, Unit 4 Harbour Yard, Leeds",Location,Campaign,Search | Plumber | Bradford,Enabled,1234,7
+01632 960100,Call,Campaign,Search | Plumber | Wakefield,Enabled,1525,16
+"Harbourline Home Services, Unit 4 Harbour Yard, Leeds",Location,Campaign,Search | Plumber | Wakefield,Enabled,1009,5
+01632 960100,Call,Campaign,Search | Plumber | Huddersfield,Enabled,1370,15
+"Harbourline Home Services, Unit 4 Harbour Yard, Leeds",Location,Campaign,Search | Plumber | Huddersfield,Enabled,906,5
+01632 960100,Call,Campaign,Search | Plumber | Halifax,Enabled,949,10
+"Harbourline Home Services, Unit 4 Harbour Yard, Leeds",Location,Campaign,Search | Plumber | Halifax,Enabled,627,3
+01632 960310,Call,Campaign,Search | Plumber | York,Enabled,1934,22
+"Harbourline Home Services, 2 Example Row, York",Location,Campaign,Search | Plumber | York,Enabled,1279,7
+01632 960310,Call,Campaign,Search | Plumber | Harrogate,Enabled,682,7
+"Harbourline Home Services, 2 Example Row, York",Location,Campaign,Search | Plumber | Harrogate,Enabled,451,2
+01632 960400,Call,Campaign,Search | Plumber | Hull,Enabled,1779,20
+"Harbourline Home Services, 2 Example Row, York",Location,Campaign,Search | Plumber | Hull,Enabled,1177,7
+01632 960400,Call,Campaign,Search | Plumber | Sheffield,Enabled,3646,45
+"Harbourline Home Services, Unit 9 Forge Park, Sheffield",Location,Campaign,Search | Plumber | Sheffield,Enabled,2411,15
+01632 960400,Call,Campaign,Search | Plumber | Rotherham,Enabled,1234,14
+"Harbourline Home Services, Unit 9 Forge Park, Sheffield",Location,Campaign,Search | Plumber | Rotherham,Enabled,816,5
+01632 960400,Call,Campaign,Search | Plumber | Doncaster,Enabled,1587,18
+"Harbourline Home Services, Unit 9 Forge Park, Sheffield",Location,Campaign,Search | Plumber | Doncaster,Enabled,1050,6
+01632 960400,Call,Campaign,Search | Plumber | Barnsley,Enabled,1128,13
+"Harbourline Home Services, Unit 9 Forge Park, Sheffield",Location,Campaign,Search | Plumber | Barnsley,Enabled,746,4
+01632 960200,Call,Campaign,Search | Plumber | Manchester,Enabled,6789,75
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Manchester,Enabled,4490,25
+01632 960200,Call,Campaign,Search | Plumber | Salford,Enabled,1054,12
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Salford,Enabled,697,4
+01632 960250,Call,Campaign,Search | Plumber | Stockport,Enabled,1637,18
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Stockport,Enabled,1082,6
+01632 960200,Call,Campaign,Search | Plumber | Bolton,Enabled,1333,15
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Bolton,Enabled,882,5
+01632 960200,Call,Campaign,Search | Plumber | Oldham,Enabled,967,11
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Oldham,Enabled,640,4
+01632 960200,Call,Campaign,Search | Plumber | Rochdale,Paused,508,5
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Rochdale,Paused,336,2
+01632 960200,Call,Campaign,Search | Plumber | Wigan,Enabled,1048,12
+"Harbourline Home Services, Unit 1 Canal Works, Manchester",Location,Campaign,Search | Plumber | Wigan,Enabled,693,4
+01632 960500,Call,Campaign,Search | Plumber | Liverpool,Enabled,4154,50
+"Harbourline Home Services, 14 Example Quay, Liverpool",Location,Campaign,Search | Plumber | Liverpool,Enabled,2747,17
+01632 960500,Call,Campaign,Search | Plumber | Birkenhead,Enabled,1004,11
+"Harbourline Home Services, 14 Example Quay, Liverpool",Location,Campaign,Search | Plumber | Birkenhead,Enabled,664,4
+01632 960500,Call,Campaign,Search | Plumber | Warrington,Enabled,2139,20
+"Harbourline Home Services, 14 Example Quay, Liverpool",Location,Campaign,Search | Plumber | Warrington,Enabled,1414,7
+01632 960600,Call,Campaign,Search | Plumber | Preston,Enabled,1674,19
+"Harbourline Home Services, 3 Mill Lane Example Estate, Preston",Location,Campaign,Search | Plumber | Preston,Enabled,1107,6
+01632 960600,Call,Campaign,Search | Plumber | Blackburn,Enabled,1147,13
+01632 960000,Call,Campaign,Search | Brand | Harbourline,Enabled,1584,32

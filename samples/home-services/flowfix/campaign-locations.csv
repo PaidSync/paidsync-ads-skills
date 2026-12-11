@@ -1,0 +1,7 @@
+Campaign,Targeted location,Target type,Radius (mi),Location option
+FF | Search | Emergency Plumber | Yorkshire,"Yorkshire and the Humber, England, United Kingdom",Region,,Presence: people in or regularly in your locations
+FF | Search | Emergency Plumber | North West,"North West England, United Kingdom",Region,,Presence: people in or regularly in your locations
+FF | Search | Boiler Repair | Yorkshire,"Yorkshire and the Humber, England, United Kingdom",Region,,Presence: people in or regularly in your locations
+FF | Search | Boiler Repair | North West,"North West England, United Kingdom",Region,,Presence: people in or regularly in your locations
+FF | Search | Lincoln,"Lincoln, England, United Kingdom",City,,Presence: people in or regularly in your locations
+FF | Search | Brand | FlowFix,United Kingdom,Country,,Presence: people in or regularly in your locations
