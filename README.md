@@ -128,6 +128,18 @@ Every skill here works from files and stays useful without anything else. Each o
 
 When PaidSync is connected in your chat, the skills use it; without it, they work from your files.
 
+### What the PaidSync connector in this plugin can do
+
+This plugin adds one remote connector, `https://mcp.paidsync.ai/mcp`. It acts only on the accounts you connect to your PaidSync.ai account. Besides reading reports, its tools can:
+
+- **Publish:** create campaigns, ad groups, ads, keywords and audiences, turn campaigns on, publish a Google Tag Manager version, submit LinkedIn lead forms for review, and add or update Merchant Center products that shoppers can see.
+- **Delete or remove:** remove or delete campaigns, ad groups, ads, keywords, assets, audiences, labels, targeting, conversion actions and GA4 key events, Tag Manager tags, triggers, variables and workspaces, Merchant Center products and return policies, Microsoft feeds and bid strategies, and Meta test leads.
+- **Send data:** upload your customer lists to Google and Meta audiences and company lists to LinkedIn, upload offline and adjusted conversions, upload images and videos to ad platforms, send a Meta test lead (which can reach a CRM or automation connected to that form), and send a problem report to PaidSync support.
+- **Change spend:** change budgets, bids and bidding strategies, pause or enable campaigns, and turn on Google auto-apply recommendations, which lets Google apply future budget or bid changes by itself. These change what your ad accounts spend. No tool charges a card or pays anyone; billing stays with each ad platform.
+- **Change access:** create a new Google Ads account and send you an admin invitation to it, create or remove links between your accounts (such as Google Analytics to Google Ads), and switch which connected ad account a chat works on.
+
+Claude is instructed to make a change only when you ask for it. Many change tools show a preview first and run after you approve it, and pausing, removing or disabling usually needs your explicit confirmation; some tools have no preview, so Claude is instructed to tell you exactly what will change and wait for your go-ahead. The skills themselves read files you give them and change nothing.
+
 ## Related guides
 
 - [Connect Google Ads to Claude](https://paidsync.ai/connect/google-ads-to-claude?utm_source=skills&utm_campaign=readme) and [to ChatGPT](https://paidsync.ai/connect/google-ads-to-chatgpt?utm_source=skills&utm_campaign=readme)
