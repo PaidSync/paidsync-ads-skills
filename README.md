@@ -2,7 +2,7 @@
 
 Nineteen free PPC skills that audit, fix and build Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have, or from your live accounts through the PaidSync connector this plugin brings: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing, a results report and a full Search campaign build. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
 
-They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill are in this repo, so you can see the result before you install anything.
+They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill (the new campaign build excepted, its example is to follow) are in this repo, so you can see the result before you install anything.
 
 ## Install
 
@@ -120,7 +120,7 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 
 ## Do it live with PaidSync (optional)
 
-Every skill here works from files and stays useful without anything else. With the PaidSync connector this plugin brings, the same skills read your ad accounts and tracking directly (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager, Search Console and Merchant Center), so you can skip the exports: ask "Audit my Google Ads account" and the skill reads the live account. A skill makes a change only through the connector, shows it as a preview first and makes it only after you approve it. PaidSync has a free plan and paid plans.
+Every skill here works from files and stays useful without anything else. With the PaidSync connector this plugin brings, the same skills read your ad accounts and tracking directly (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager, Search Console and Merchant Center), so you can skip the exports: ask "Audit my Google Ads account" and the skill reads the live account. A skill makes a change only through the connector: it tells you the exact change first and makes it only after you approve it. PaidSync has a free plan and paid plans.
 
 - **Claude (web, desktop or mobile):** the connector comes with this plugin; sign in to PaidSync when Claude asks. Without the plugin: Customize, then Connectors, click +, search PaidSync and click Connect.
 - **ChatGPT:** open Plugins in the sidebar and search PaidSync.
