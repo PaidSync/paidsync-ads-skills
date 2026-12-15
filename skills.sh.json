@@ -4,4 +4,5 @@
     { "title": "Audits", "skills": ["google-ads-audit", "meta-ads-audit", "agency-weekly-check"] },
     { "title": "Tracking and conversions", "skills": ["conversion-tracking-check", "tag-manager-audit", "lead-gen-conversion-goals", "phone-call-conversions", "offline-conversion-import", "cookie-consent-loss"] },
     { "title": "Structure and locations", "skills": ["geo-campaign-consolidation", "multi-location-ads", "sister-sites-overlap"] },
+    { "title": "Build", "skills": ["google-ads-campaign-build"] },
     { "title": "Results and planning", "skills": ["ads-drop-diagnosis", "ads-results-recap", "ad-budget-pacing", "ad-copy-writer"] } ] }
