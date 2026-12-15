@@ -13,6 +13,8 @@ Read a Tag Manager container export and say, tag by tag, what will count wrongly
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 - The container export: Tag Manager > Admin > Export container, choosing the **published (live) version**, not a workspace draft. It is a JSON file.
 - Optionally the site address, to compare with what the page loads (if this assistant can open web pages).
 - Which conversions matter to them, and which ad and analytics accounts they expect to see (GA4 measurement ID, Google Ads account IDs, Meta pixel, LinkedIn partner ID).

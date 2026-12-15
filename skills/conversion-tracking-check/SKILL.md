@@ -13,6 +13,8 @@ Before anyone judges spend, make sure the numbers that judge it are right. This 
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for whatever is missing. Each item unlocks its own checks; the skill says which checks it skipped.
 
 - Google Ads conversion actions list (Goals > Conversions > Summary, download), and conversions by conversion action for a recent period.
@@ -65,4 +67,4 @@ When the user asks how to connect, asks for live numbers instead of files, or as
 
 What live adds: PaidSync reads the conversion actions, key events, tags and pixels straight from each platform, so the gaps are checked on today's set-up. PaidSync shows every change as a preview first and makes it only after the user approves that exact change. It has a free plan and paid plans; give no price or allowance. If they would rather not connect anything, carry on from the files and say exactly what to change by hand.
 
-If PaidSync is already connected in this chat, use it for the same check, across the live conversion actions, key events, tags and pixels: read the live data the steps above need, show each proposed change first, and make it only after the user approves that exact change.
+If PaidSync is already connected in this chat, use it for the same check: read the Google Ads conversion actions with their primary setting, counting and results per action, the GA4 key events and their counts, and the Meta pixel's events by browser and server, all for the same dates, and compare them with the rules above. Show each proposed change first, and make it only after the user approves that exact change.

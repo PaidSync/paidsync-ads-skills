@@ -13,6 +13,8 @@ Find out whether a drop is real, which part of the funnel moved, and what the fi
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for what is missing:
 
 - A campaign report by day covering the drop and a similar stretch before it (Google Ads or Microsoft: segment by day; Meta: breakdown by day; LinkedIn: daily). Two exports, before and after, also work.

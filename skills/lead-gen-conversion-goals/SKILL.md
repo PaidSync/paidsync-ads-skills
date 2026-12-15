@@ -15,6 +15,8 @@ Answer in the user's language.
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once, only for what is missing:
 
 - The conversion actions list (Google Ads: Goals > Conversions > Summary, then Download), with All conv. for the period.

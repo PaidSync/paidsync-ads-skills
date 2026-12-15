@@ -17,6 +17,8 @@ Use another skill when the question is different: a drop where clicks or real or
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once, in one message, only for what is missing. Each file should cover at least four weeks before the banner change and the same number of days after it.
 
 1. **Google Ads campaigns by day** (Campaigns > Segment > Time > Day > Download) with Day, Campaign, Clicks, Cost, Conversions and Conv. value.

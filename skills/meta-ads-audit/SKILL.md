@@ -13,6 +13,8 @@ A health check of a Meta ad account built from Ads Manager exports, with a separ
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for what is missing:
 
 - An Ads Manager export at ad level for the last 14 to 30 days, with these columns: campaign, ad set and ad names, delivery, attribution setting, result indicator, results, cost per result, amount spent, impressions, reach, frequency, CPM, link clicks, CTR (link). Add a breakdown by day for the creative trend screen.

@@ -15,6 +15,8 @@ Answer in the user's language.
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once, only for what is missing:
 
 - The call details report for the period (Google Ads: Campaigns > Insights and reports > Report editor > Ads and assets > Call details, then Download). Columns used: Call start time, Call end time, Duration (seconds), Caller area code, Caller phone number if shown, Call status, Call type, Call source, Campaign.

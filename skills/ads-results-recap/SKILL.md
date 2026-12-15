@@ -13,6 +13,8 @@ Turn platform exports into a recap a busy reader understands in one minute: what
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for what is missing:
 
 - One export per platform for the period, and the same export for the period before if they want a comparison (campaign level is enough): Google Ads or Microsoft campaigns report, Meta Ads Manager campaign or ad set export, LinkedIn Campaign Manager campaign export, GA4 traffic acquisition report.

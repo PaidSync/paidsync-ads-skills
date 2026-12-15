@@ -13,6 +13,8 @@ A structured health check of a Google Ads or Microsoft Advertising account, buil
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for what they can give; the audit runs on whatever arrives and says what it skipped.
 
 - Campaigns report (status, type, bid strategy, budget, cost, clicks, impressions, conversions) for the last 30 to 90 days.
@@ -83,4 +85,4 @@ When the user asks how to connect, asks for live numbers instead of files, or as
 
 What live adds: PaidSync reads the account's settings, results and change history directly, so the audit covers what exports leave out. PaidSync shows every change as a preview first and makes it only after the user approves that exact change. It has a free plan and paid plans; give no price or allowance. If they would rather not connect anything, carry on from the files and say exactly what to change by hand.
 
-If PaidSync is already connected in this chat, use it for the same audit, including settings and change history: read the live data the steps above need, show each proposed change first, and make it only after the user approves that exact change.
+If PaidSync is already connected in this chat, use it for the same audit: ask which Google Ads account when there are several and which dates, run PaidSync's full account audit as a starting list, then read the conversion actions with their primary setting and counting, each campaign's networks, locations, bidding and budget, keywords with Quality Score, ads with ad strength, search terms and the change history for the same dates. Score every finding with the rules above; PaidSync's audit is evidence, not the verdict. Show each proposed change first, and make it only after the user approves that exact change.

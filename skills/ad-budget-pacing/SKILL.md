@@ -13,6 +13,8 @@ Say whether spend is on track for the month, why, and exactly which daily budget
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 - **The agreed budget** for the month (total, or per platform or campaign). This is required. Never use last month's spend as the budget; if they have none, stop and ask.
 - Month-to-date spend by day and campaign for each platform (Google Ads or Microsoft: campaigns report segmented by day; Meta: campaign export with a day breakdown; LinkedIn: daily campaign export).
 - Each campaign's current daily budget (a campaigns export usually has it).
@@ -62,4 +64,4 @@ When the user asks how to connect, asks for live numbers instead of files, or as
 
 What live adds: PaidSync reads spend and budgets straight from each account, so the forecast uses today's numbers and the budget moves can be made from the chat. PaidSync shows every change as a preview first and makes it only after the user approves that exact change. It has a free plan and paid plans; give no price or allowance. If they would rather not connect anything, carry on from the files and say exactly what to change by hand.
 
-If PaidSync is already connected in this chat, use it for the same pacing check: read the live data the steps above need, show each proposed change first, and make it only after the user approves that exact change.
+If PaidSync is already connected in this chat, use it for the same pacing check: ask for the monthly budget and which accounts, read this month's spend so far and each live campaign's daily budget straight from each account (for Meta, PaidSync projects month end from the daily budgets switched on now), and forecast as above. Show each budget change as a preview first and make it only after the user approves that exact change; a change of more than half a campaign's current budget also needs the user's explicit confirmation.

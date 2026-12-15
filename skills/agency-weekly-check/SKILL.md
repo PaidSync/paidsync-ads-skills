@@ -17,6 +17,8 @@ Use another skill when the question is about one account: why one account's resu
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once, in one message, only for what is missing:
 
 1. **The weekly accounts export** for the last five full weeks. Google Ads manager account: Accounts, then Segment > Time > Week, then Download, with Account, Customer ID, Week, Cost, Impr., Clicks, Conversions, Conv. value and Currency code. Microsoft Advertising: an account performance report by week for all accounts.

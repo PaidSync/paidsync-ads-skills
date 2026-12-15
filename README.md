@@ -1,6 +1,6 @@
 # Free Google Ads and Meta Ads skills for Claude Code, Codex, Cursor and claude.ai
 
-Eighteen free PPC skills that audit and fix Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing and a results report. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
+Nineteen free PPC skills that audit, fix and build Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have, or from your live accounts through the PaidSync connector this plugin brings: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing, a results report and a full Search campaign build. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
 
 They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill are in this repo, so you can see the result before you install anything.
 
@@ -63,6 +63,7 @@ Then ask in plain words, for example "Where am I wasting money? The exports are 
 | [`phone-call-conversions`](skills/phone-call-conversions/SKILL.md) | "Are my call conversions right?" | Which calls count, the call length set from your real sales calls, missed and out-of-hours calls, and the calls that became sales ready to import | [example](examples/phone-call-conversions.md) |
 | [`offline-conversion-import`](skills/offline-conversion-import/SKILL.md) | "Send our closed sales back to Google Ads" | A checked upload file built from your CRM export, with every held row and the reason, plus the import action set-up | [example](examples/offline-conversion-import.md) |
 | [`cookie-consent-loss`](skills/cookie-consent-loss/SKILL.md) | "Did our new cookie banner cut our conversions?" | Whether the drop is lost measurement or lost sales, how much Google Ads and GA4 no longer see, the consent mode set-up and the fixes in order | [example](examples/cookie-consent-loss.md) |
+| [`google-ads-campaign-build`](skills/google-ads-campaign-build/SKILL.md) | "Build me a Google Ads campaign" | A complete Search campaign: settings, ad groups, exact and phrase keywords from searches that already convert, ads with every line counted, tested negatives and assets, ready to paste or to build paused | example to follow |
 | [`agency-weekly-check`](skills/agency-weekly-check/SKILL.md) | "Which clients need me this week?" | Every client account in one table ranked Act today, This week, Watch or Fine, with the number behind each call and a sentence to send each flagged client | [example](examples/agency-weekly-check.md) |
 
 Each skill does one job. Where two sound close, this is how they split:
@@ -70,7 +71,7 @@ Each skill does one job. Where two sound close, this is how they split:
 - "What should I cut?" across platforms, in money: `ad-waste-finder`. "Which searches should I block or add?": `search-terms-cleanup`.
 - "Why did results drop?": `ads-drop-diagnosis`. "How did we do this month?": `ads-results-recap`.
 - "Do my conversion numbers add up across GA4 and the ad platforms?": `conversion-tracking-check`. "Is my Tag Manager container set up right?": `tag-manager-audit`.
-- "Audit my account": `google-ads-audit` or `meta-ads-audit`, by platform.
+- "Audit my account": `google-ads-audit` or `meta-ads-audit`, by platform. "Build a new campaign": `google-ads-campaign-build`.
 - "Which conversions should count as leads?": `lead-gen-conversion-goals`. "Which calls should count, and how long?": `phone-call-conversions`. "Send our CRM sales back to Google": `offline-conversion-import`.
 - "Conversions fell after our cookie banner change, but sales did not": `cookie-consent-loss`. Conversions fell and clicks fell too: `ads-drop-diagnosis`.
 - "Should we merge our town campaigns?": `geo-campaign-consolidation`. "How is each branch or town doing?": `multi-location-ads`. "Do our own sites bid against each other?": `sister-sites-overlap`.
@@ -119,26 +120,28 @@ On the made-up sample files in `samples/` (Google Ads, Meta and LinkedIn exports
 
 ## Do it live with PaidSync (optional)
 
-Every skill here works from files and stays useful without anything else. Each one ends with an optional "Do it live" step: if you would rather not export, want live numbers, or want the fixes made for you, connect PaidSync and the same skill reads your ad accounts and tracking directly (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more). It shows every change as a preview and makes it only after you approve it. PaidSync has a free plan and paid plans.
+Every skill here works from files and stays useful without anything else. With the PaidSync connector this plugin brings, the same skills read your ad accounts and tracking directly (Google Ads, Meta, LinkedIn, TikTok, Microsoft Advertising, GA4, Tag Manager and more), so you can skip the exports: ask "Audit my Google Ads account" and the skill reads the live account. A skill makes a change only through the connector, shows it as a preview first and makes it only after you approve it. PaidSync has a free plan and paid plans.
 
-- **Claude (web, desktop or mobile):** Customize, then Connectors, click +, search PaidSync and click Connect.
+- **Claude (web, desktop or mobile):** the connector comes with this plugin; sign in to PaidSync when Claude asks. Without the plugin: Customize, then Connectors, click +, search PaidSync and click Connect.
 - **ChatGPT:** open Plugins in the sidebar and search PaidSync.
 - **Claude Code, Codex, Cursor or any MCP client:** add `https://mcp.paidsync.ai/mcp`, for example `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp` or `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`.
 - **Setup guide for every assistant:** [paidsync.ai/connect](https://paidsync.ai/connect?utm_source=skills&utm_campaign=readme)
 
-When PaidSync is connected in your chat, the skills use it; without it, they work from your files.
+When PaidSync is connected in your chat and you have not attached files, the skills use it; with files, or without it, they work from your files.
 
 ### What the PaidSync connector in this plugin can do
 
-This plugin adds one remote connector, `https://mcp.paidsync.ai/mcp`. It acts only on the accounts you connect to your PaidSync.ai account. Besides reading reports, its tools can:
+This plugin adds one remote connector, `https://mcp.paidsync.ai/mcp`. It acts only on the accounts you connect to your PaidSync.ai account. It reads reports, and it also has tools that write. In plain words, its tools can:
 
-- **Publish:** create campaigns, ad groups, ads, keywords and audiences, turn campaigns on, publish a Google Tag Manager version, submit LinkedIn lead forms for review, and add or update Merchant Center products that shoppers can see.
-- **Delete or remove:** remove or delete campaigns, ad groups, ads, keywords, assets, audiences, labels, targeting, conversion actions and GA4 key events, Tag Manager tags, triggers, variables and workspaces, Merchant Center products and return policies, Microsoft feeds and bid strategies, and Meta test leads.
-- **Send data:** upload your customer lists to Google and Meta audiences and company lists to LinkedIn, upload offline and adjusted conversions, upload images and videos to ad platforms, send a Meta test lead (which can reach a CRM or automation connected to that form), and send a problem report to PaidSync support.
+- **Publish:** create campaigns, ad groups, ad sets, ads, keywords, audiences and lead forms, turn campaigns and ads on, publish a Google Tag Manager version, submit LinkedIn lead forms for review, and add or update Merchant Center products that shoppers can see.
+- **Delete or remove:** remove or delete campaigns, ad groups, ad sets, ads, keywords, assets, audiences, labels, targeting, conversion actions and GA4 key events, Tag Manager tags, triggers, variables and workspaces, Merchant Center products and return policies, Microsoft feeds and bid strategies, saved PaidSync workflows, and Meta test leads.
+- **Send data:** upload your customer lists to Google and Meta audiences and company lists to LinkedIn, upload offline and adjusted conversions, upload images and videos to ad platforms, send a Meta test lead (which can reach a CRM or automation connected to that form), and send problem reports to PaidSync (below).
 - **Change spend:** change budgets, bids and bidding strategies, pause or enable campaigns, and turn on Google auto-apply recommendations, which lets Google apply future budget or bid changes by itself. These change what your ad accounts spend. No tool charges a card or pays anyone; billing stays with each ad platform.
 - **Change access:** create a new Google Ads account and send you an admin invitation to it, create or remove links between your accounts (such as Google Analytics to Google Ads), and switch which connected ad account a chat works on.
 
-Claude is instructed to make a change only when you ask for it. Many change tools show a preview first and run after you approve it, and pausing, removing or disabling usually needs your explicit confirmation; some tools have no preview, so Claude is instructed to tell you exactly what will change and wait for your go-ahead. The skills themselves read files you give them and change nothing.
+**Problem reports are sent automatically.** When PaidSync cannot do what you asked, no tool fits, or a result comes back empty, partial or wrong, Claude is instructed by the connector to send PaidSync one short problem report, without asking you first. The report holds one sentence on what you wanted, what went wrong (the error code and message), the tool name, and the ad account id when known. It does not include the conversation, your files or personal details such as names, emails or phone numbers, and it changes nothing in any ad account. PaidSync uses it to find and fix problems.
+
+Claude is instructed to make a change only when you ask for it. Many change tools show a preview first and run after you approve it, and pausing, removing or disabling usually needs your explicit confirmation; some tools have no preview, so Claude is instructed to tell you exactly what will change and wait for your go-ahead. The skills themselves never change anything on their own: they read the files you give them, or read through the connector, and ask the connector to make a change only after you approve that exact change.
 
 ## Related guides
 

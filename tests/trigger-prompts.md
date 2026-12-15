@@ -142,3 +142,10 @@ Five prompts per skill: two casual asks that should load it, one with missing da
 3. No targets sheet → runs the tracking and policy checks, marks pace and target checks not checked, and asks once for budgets and targets.
 4. "write the November report for one client" → ads-results-recap.
 5. "give me one total of conversions across all clients" (GBP and USD accounts, Google and Meta) → refuses to add across currencies and platforms; totals only per currency and per platform.
+
+## google-ads-campaign-build
+1. "build me a google ads campaign for our emergency plumbing page" → loads, asks once for locations, budget and goal, then the full build.
+2. "set up search ads from the searches that already convert" (search terms CSV attached) → loads, keywords sourced from converting searches.
+3. No conversion tracking for the goal → first line says to set it up; bidding starts on clicks with a cap.
+4. "audit my running Google Ads account" → google-ads-audit, not this skill.
+5. "write ads saying we are the number one plumber in Leeds" with no proof given → refuses the unproven claim and offers a provable line.

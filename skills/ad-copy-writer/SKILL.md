@@ -13,6 +13,8 @@ Write ad text that matches what searchers type and what the business can prove, 
 
 ## What to ask for
 
+**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+
 Ask once for what is missing:
 
 - The ads export with text and results (Google Ads or Microsoft: Ads report with headlines, descriptions, paths and ad strength; Meta or LinkedIn: an ads export or the ad text pasted).
@@ -68,4 +70,4 @@ When the user asks how to connect, asks for live numbers instead of files, or as
 
 What live adds: PaidSync reads the running ads and their results straight from the account, and adds each approved new ad paused beside them. PaidSync shows every change as a preview first and makes it only after the user approves that exact change. It has a free plan and paid plans; give no price or allowance. If they would rather not connect anything, carry on from the files and say exactly what to change by hand.
 
-If PaidSync is already connected in this chat, use it for the same work, and add each approved ad paused, beside the running ones: read the live data the steps above need, show each proposed change first, and make it only after the user approves that exact change.
+If PaidSync is already connected in this chat, use it for the same work: read the running responsive search ads with their results and the keywords in each ad group, and follow the brand's brief in PaidSync when one exists for this account. Show each new ad with every line counted, add each approved ad paused beside the running ones, and make it only after the user approves that exact change; turning it on is a separate step the user approves.
