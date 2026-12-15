@@ -1,7 +1,7 @@
 {
   "name": "paidsync-ads-skills",
   "displayName": "Google Ads and Meta Ads Skills by PaidSync.ai",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Free ads skills that audit, fix and build Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager: wasted spend, search terms and negatives, account audits, budget pacing, ad copy, conversion tracking, a full Search campaign build, call and offline conversions, cookie consent loss, location campaigns, agency weekly checks. Work from your exports, or live through the bundled PaidSync connector and the skills ask for your approval before any change.",
   "author": {
     "name": "PaidSync",
