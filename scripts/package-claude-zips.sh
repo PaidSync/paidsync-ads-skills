@@ -4,8 +4,8 @@
 set -e
 cd "$(dirname "$0")/.."
 rm -rf dist && mkdir -p dist
-for dir in skills/*/; do
+for dir in skills/*/ plugins/*/skills/*/; do
   name=$(basename "$dir")
-  (cd skills && zip -qr "../dist/$name.zip" "$name")
+  (cd "$(dirname "$dir")" && zip -qr "$OLDPWD/dist/$name.zip" "$name")
   echo "dist/$name.zip"
 done

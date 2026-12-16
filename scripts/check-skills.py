@@ -9,7 +9,7 @@ except ImportError:
 root = pathlib.Path(__file__).resolve().parent.parent
 errors = []
 names = []
-for skill in sorted((root / "skills").glob("*/SKILL.md")):
+for skill in sorted((root / "skills").glob("*/SKILL.md")) + sorted(root.glob("plugins/*/skills/*/SKILL.md")):
     text = skill.read_text(encoding="utf-8")
     parts = text.split("---", 2)
     if len(parts) < 3 or parts[0].strip():
@@ -43,15 +43,15 @@ for skill in sorted((root / "skills").glob("*/SKILL.md")):
         if re.search(r"[$\u20ac\u00a3%]|\b\d", plain): errors.append(f"{folder}: Do it live section must hold no price, number or percentage")
     names.append(name)
 if len(set(names)) != len(names): errors.append("two skills share a name")
-readme = (root / "README.md").read_text(encoding="utf-8")
-part = readme.split("## Do it live with PaidSync (optional)")
-if len(part) != 2: errors.append("README: needs one '## Do it live with PaidSync (optional)' section")
-else:
+for rp in [root / "README.md"] + sorted(root.glob("plugins/*/README.md")):
+    readme, rn = rp.read_text(encoding="utf-8"), rp.relative_to(root)
+    part = readme.split("## Do it live with PaidSync (optional)")
+    if len(part) != 2: errors.append(f"{rn}: needs one '## Do it live with PaidSync (optional)' section"); continue
     sec = part[1].split("\n## ")[0]
     for need in ("free plan and paid plans", "only after you approve", "https://mcp.paidsync.ai/mcp", "utm_source=skills&utm_campaign=readme"):
-        if need not in sec: errors.append(f"README: Do it live section must say '{need}'")
+        if need not in sec: errors.append(f"{rn}: Do it live section must say '{need}'")
     plain = re.sub(r"https?://\S+|`[^`]*`", "", sec)
-    if re.search(r"[$\u20ac\u00a3%]|\b\d", plain): errors.append("README: Do it live section must hold no price or number")
+    if re.search(r"[$\u20ac\u00a3%]|\b\d", plain): errors.append(f"{rn}: Do it live section must hold no price or number")
 print(f"{len(names)} skills checked")
 for e in errors: print("FAIL", e)
 sys.exit(1 if errors else 0)

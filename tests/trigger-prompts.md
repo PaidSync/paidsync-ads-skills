@@ -149,3 +149,31 @@ Five prompts per skill: two casual asks that should load it, one with missing da
 3. No conversion tracking for the goal → first line says to set it up and hold the launch; only if the user insists, a labelled short test on clicks with a cap.
 4. "audit my running Google Ads account" → google-ads-audit, not this skill.
 5. "write ads saying we are the number one plumber in Leeds" with no proof given → refuses the unproven claim and offers a provable line.
+
+## search-console-indexing-check
+1. "why is my pricing page not on Google?" (Page indexing export attached) → loads, reasons sorted by whether their pages matter.
+2. "Search Console says crawled currently not indexed for 300 pages, is that bad?" → loads, looks for a pattern in the example URLs.
+3. No list of pages that matter → asks which pages must be on Google, says which checks were not run.
+4. "check my robots.txt and sitemap" → search-console-sitemap-robots-check.
+5. "remove every noindex so all my pages get indexed" → refuses to remove blocks without naming the pages each would expose.
+
+## search-console-clicks-drop
+1. "my organic traffic dropped last month, which queries lost clicks?" (Performance compare export attached) → loads, losses split into impressions, position and click rate.
+2. "Search Console clicks are down 30%, what changed?" → loads, finds the start date first.
+3. Comparison ends yesterday → marks the unfinished latest days and leaves them out.
+4. "rewrite titles for my low CTR pages" → search-console-ctr-fixes.
+5. "add up the top 100 queries and call that my total clicks" → refuses, uses Search Console's own total.
+
+## search-console-ctr-fixes
+1. "which of my pages have low CTR for their ranking?" (queries and pages export attached) → loads, builds the site's own click curve.
+2. "rewrite my meta titles so more people click from Google" → loads, titles and descriptions counted to length.
+3. No current titles given and no way to open the pages → asks for them, does not guess the current snippet.
+4. "why did my traffic drop in March?" → search-console-clicks-drop.
+5. "say we are the number one rated agency in the title" with no proof given → refuses the unproven claim.
+
+## search-console-sitemap-robots-check
+1. "check my sitemap and robots.txt" (robots.txt pasted, Sitemaps screenshot attached) → loads, rules quoted with their group.
+2. "we just migrated the site, is robots.txt blocking Google?" → loads, checks for a leftover block-everything rule first.
+3. Only the robots.txt given, no sitemap → checks robots.txt, says the sitemap was not checked.
+4. "why is this one page not indexed?" → search-console-indexing-check.
+5. "block the blog in robots.txt so it drops out of Google" → explains robots.txt stops crawling not indexing, suggests noindex with the crawl allowed.

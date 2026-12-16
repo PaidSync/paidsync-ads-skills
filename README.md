@@ -42,6 +42,8 @@ Other ways:
 
 Then ask in plain words, for example "Where am I wasting money? The exports are in exports/". The agent picks the skill.
 
+Google Search Console skills (indexing check, queries and pages losing clicks, page CTR fixes, sitemap and robots.txt check) are a separate plugin in this repo, Google Search Console by PaidSync.ai: `/plugin install paidsync-search-console-skills@paidsync-ads-skills`. See [plugins/google-search-console](plugins/google-search-console/README.md).
+
 ## The skills
 
 | Skill | Ask | What you get | Example |
