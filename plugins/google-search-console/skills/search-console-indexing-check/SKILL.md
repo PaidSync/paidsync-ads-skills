@@ -13,7 +13,9 @@ Which pages Google left out and why, sorted so the user fixes the pages that mat
 
 ## What to ask for
 
-**Live property first.** When the user has not attached files and PaidSync is connected in this chat, read the property directly as the last section describes and ask for only one export: Google's Page indexing totals and reason list are not in its API, so ask for that export or a screenshot of it even when live. Otherwise ask only for what Search Console cannot tell you (which pages matter most, which property when there are several). Otherwise ask once for:
+**Live property first.** When the user has not attached files and PaidSync is connected in this chat, read the property directly as the last section describes and ask for only one export: Google's Page indexing totals and reason list are not in its API, so ask for that export or a screenshot of it even when live. Besides that, ask only for what Search Console cannot tell you (which pages matter most, which property when there are several).
+
+**Working from files.** When PaidSync is not connected, ask once for:
 
 - The Page indexing report (Indexing, then Pages): the export of the chart and of the reasons pages are not indexed, with the page count for each reason.
 - For each reason that holds pages they care about, the drill-down export listing its example URLs with the last crawl date.
