@@ -1,9 +1,8 @@
 {
   "name": "paidsync-search-console-skills",
   "displayName": "Google Search Console by PaidSync.ai",
-  "icon": ".claude-plugin/icon.png",
   "version": "1.0.0",
-  "description": "Google Search Console skills for site owners and SEOs: why pages are not on Google, which queries and pages are losing clicks, which pages earn too few clicks for their rankings with title and description fixes, and a sitemap and robots.txt check. Work from your Search Console exports, or live through the bundled PaidSync connector, which only reads Search Console.",
+  "description": "Google Search Console skills for site owners and SEOs: why pages are not on Google, which queries and pages are losing clicks, which pages earn too few clicks for their rankings with title and description fixes, and a sitemap and robots.txt check. Work from your Search Console exports, or live through the bundled PaidSync connector. The connector also manages ad accounts, and any change it makes is shown to you first and made only after you approve it.",
   "author": {
     "name": "PaidSync",
     "email": "support@paidsync.ai",
