@@ -1,0 +1,34 @@
+{
+  "name": "paidsync-search-console-skills",
+  "displayName": "Google Search Console by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "Google Search Console skills for site owners and SEOs: why pages are not on Google, which queries and pages are losing clicks, which pages earn too few clicks for their rankings with title and description fixes, and a sitemap and robots.txt check. Work from your Search Console exports, or live through the bundled PaidSync connector, which only reads Search Console.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=claude_directory&utm_medium=plugin&utm_campaign=paidsync-search-console-skills",
+  "repository": "https://github.com/PaidSync/paidsync-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-search-console",
+    "seo",
+    "indexing",
+    "ctr",
+    "sitemap",
+    "robots-txt",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://paidsync.ai/privacy",
+  "termsOfServiceUrl": "https://paidsync.ai/terms",
+  "skills": "./skills",
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp"
+    }
+  },
+  "supportUrl": "https://github.com/PaidSync/paidsync-ads-skills/issues",
+  "documentationUrl": "https://github.com/PaidSync/paidsync-ads-skills/tree/main/plugins/google-search-console#readme"
+}
