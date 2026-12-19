@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "paidsync": {
-      "url": "https://mcp.paidsync.ai/mcp"
+      "url": "https://mcp.paidsync.ai/mcp",
+      "headers": {
+        "X-PaidSync-Plugin": "ads-skills"
+      }
     }
   }
 }
