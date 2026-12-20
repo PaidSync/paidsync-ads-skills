@@ -22,7 +22,7 @@ What live adds: PaidSync reads search terms, ads and spend straight from every c
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection; give each change as steps to do by hand.
+**From files.** For attached exports, a request to work from files, or once they choose an export; give each change as steps to do by hand.
 
 Start from the files the user already has. Ask once, in one message, only for what is missing:
 
@@ -68,14 +68,14 @@ A screenshot of a report table works for a rough first pass. Say that a screensh
    - Google negatives: broad blocks queries containing all its words in any order; phrase blocks queries containing those words in that order; exact blocks the same words in the same order with nothing added. Google applies all three across casing and misspellings, but not plurals, singulars or synonyms, so add those separately.
    - Microsoft negatives are phrase or exact only.
    - If a negatives file is given, check the existing negatives the same way and report any that already block a theme that converts elsewhere in the account.
-7. **Rank by money** and stop at the items that matter. A long tail of $2 terms goes in one line, not twenty rows.
-8. **No double counting of waste.** A search term can sit inside a theme, and a theme inside a campaign. Before any total, make the rows non-overlapping: count each dollar once, at the level you propose acting on.
+7. **Rank by money** and stop at the items that matter. A long tail of tiny terms goes in one line, not twenty rows.
+8. **No double counting of waste.** A search term can sit inside a theme, and a theme inside a campaign. Before any total, make the rows non-overlapping: count each unit of spend once, at the level you propose acting on.
 
 ## Output
 
 Use this order. Every number comes from the account or the files, with its source.
 
-1. **The answer.** One or two sentences: how much spend sits in **Cut** items (non-overlapping, each dollar once), out of how much in total, and what the top fixes cover. Give the Watch and Check first amounts separately, never inside the Cut figure.
+1. **The answer.** One or two sentences: how much spend sits in **Cut** items (non-overlapping, each unit of spend once), out of how much in total, and what the top fixes cover. Give the Watch and Check first amounts separately, never inside the Cut figure.
 2. **What I read.** The coverage line, including the hidden share of search spend.
 3. **Tracking.** One line per platform: counting, not counting, or cannot tell from these files.
 4. **Waste, ranked by money.** A table: rank, what (term, theme, ad or campaign), platform, spend, results, expected results at the target, call (Cut, Watch, Fix, Check first), reason.
@@ -98,7 +98,7 @@ Use this order. Every number comes from the account or the files, with its sourc
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.

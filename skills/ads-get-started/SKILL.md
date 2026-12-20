@@ -16,7 +16,7 @@ Take someone from "I just installed this" to a first real answer about their own
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the first read in the steps below. When the user has several accounts and has not said which, list them by name and ask; never guess. Change nothing in this skill: any change goes through the matching skill, shown first and made only after the user approves that exact change.
-- **PaidSync not in this chat yet:** ask only the goal question first. After they answer, say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop and wait for their choice. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** ask only the goal question first, unless they already gave a goal. After that, say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop and wait for their choice. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: the first answer comes from the account as it is today, with no export to find or download. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -36,7 +36,7 @@ What live adds: the first answer comes from the account as it is today, with no 
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection; give each change as steps to do by hand. Ask for the one export that fits the goal:
+**From files.** For attached exports, a request to work from files, or once they choose an export; give each change as steps to do by hand. Ask for the one export that fits the goal:
 
 - **Wasted spend:** the Google Ads or Microsoft search terms report, or a Meta or LinkedIn campaign export, plus what one lead or sale is worth to them.
 - **Results:** a campaigns export by day for the last two months.
@@ -55,7 +55,7 @@ Then run the matching skill on the file, or on the brief for a build.
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same read can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.

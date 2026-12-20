@@ -24,7 +24,7 @@ What live adds: PaidSync reads every campaign, its budget, bidding and daily res
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection; give each change as steps to do by hand.
+**From files.** For attached exports, a request to work from files, or once they choose an export; give each change as steps to do by hand.
 
 Ask once, only for what is missing:
 
@@ -78,7 +78,7 @@ Optional, for the build: the user locations report and the call and location ass
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.

@@ -22,7 +22,7 @@ What live adds: PaidSync reads the converting search terms and existing keywords
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection (give each change as steps to do by hand), ask once for:
+**From files.** For attached exports, a request to work from files, or once they choose an export (give each change as steps to do by hand), ask once for:
 
 - The website page the ads will send people to, and what it sells or offers.
 - Where customers are (countries, regions, cities or a radius) and the language they search in.
@@ -67,7 +67,7 @@ Offer the plan as a table the user can copy, and as a CSV for Google Ads Editor 
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same build can be created in the live account, paused, without copying anything by hand, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.

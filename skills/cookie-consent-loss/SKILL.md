@@ -26,7 +26,7 @@ What live adds: PaidSync reads the campaign results, GA4 key events and Tag Mana
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection; give each change as steps to do by hand.
+**From files.** For attached exports, a request to work from files, or once they choose an export; give each change as steps to do by hand.
 
 Ask once, in one message, only for what is missing. Each file should cover at least four weeks before the banner change and the same number of days after it.
 
@@ -90,7 +90,7 @@ If the shop's own orders are missing, say the answer can only show that the ad p
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
