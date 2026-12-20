@@ -16,7 +16,7 @@ Go through every row of a search terms report and decide, for each term or theme
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the same cleanup: ask which Google Ads or Microsoft Advertising account and dates, read the search terms with their cost and conversions, the active keywords and the existing negative lists, and sort them as below. Show the exact negatives with the campaign or ad group each goes on, add them only after the user approves that exact list, and add any promoted search as a keyword the same way. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
-- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the search terms, keywords and negatives straight from the account, and adds the approved negatives and keywords from the chat. Every change is shown to the user first and made only after the user approves that exact change. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -81,7 +81,7 @@ Ask once, in one message, for what is missing:
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps:
+When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
