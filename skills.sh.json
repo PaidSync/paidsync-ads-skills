@@ -1,5 +1,6 @@
 { "$schema": "https://skills.sh/schemas/skills.sh.schema.json", "notGrouped": "bottom",
   "groupings": [
+    { "title": "Start here", "skills": ["ads-get-started"] },
     { "title": "Waste and search terms", "skills": ["ad-waste-finder", "search-terms-cleanup"] },
     { "title": "Audits", "skills": ["google-ads-audit", "meta-ads-audit", "agency-weekly-check"] },
     { "title": "Tracking and conversions", "skills": ["conversion-tracking-check", "tag-manager-audit", "lead-gen-conversion-goals", "phone-call-conversions", "offline-conversion-import", "cookie-consent-loss"] },

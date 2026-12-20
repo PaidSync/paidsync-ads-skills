@@ -1,6 +1,6 @@
 # Free Google Ads and Meta Ads skills for Claude Code, Codex, Cursor and claude.ai
 
-Nineteen free PPC skills that audit, fix and build Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager from the exports you already have, or from your live accounts through the PaidSync connector this plugin brings: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing, a results report and a full Search campaign build. No account, API key or connector is needed: give the agent a CSV and it answers with the numbers behind every finding.
+Twenty free PPC skills that audit, fix and build Google Ads, Meta Ads, LinkedIn, GA4 and Tag Manager on your live accounts through the PaidSync connector this plugin brings, or from the exports you already have: wasted spend, search terms to block, creative fatigue, conversion tracking gaps, which conversions should count, call and offline conversions, cookie consent losses, location campaigns, sister sites bidding against each other, an agency's weekly client check, budget pacing, a results report and a full Search campaign build. No connection? Give the agent a CSV and it answers with the numbers behind every finding.
 
 They work in Claude Code, Codex, Cursor, Gemini CLI, claude.ai and any agent that reads `SKILL.md` files. Every skill says plainly what the data cannot prove. Sample exports and a full example answer for each skill (the new campaign build excepted, its example is to follow) are in this repo, so you can see the result before you install anything.
 
@@ -48,6 +48,7 @@ Google Search Console skills (indexing check, queries and pages losing clicks, p
 
 | Skill | Ask | What you get | Example |
 |---|---|---|---|
+| [`ads-get-started`](skills/ads-get-started/SKILL.md) | "How do I start?" | One question about your goal, then a first read of your live account (or an export) and the skill to ask next | example to follow |
 | [`ad-waste-finder`](skills/ad-waste-finder/SKILL.md) | "Where am I wasting money?" | Spend that brought nothing back, ranked in dollars, with paste-ready negatives and pauses | [example](examples/ad-waste-finder.md) |
 | [`search-terms-cleanup`](skills/search-terms-cleanup/SKILL.md) | "Clean up my search terms" | Every search sorted into block, watch or add as a keyword, with each negative tested against your converting searches | [example](examples/search-terms-cleanup.md) |
 | [`google-ads-audit`](skills/google-ads-audit/SKILL.md) | "Audit my Google Ads account" | A health check of Google Ads or Microsoft Advertising, each finding marked Keep, Fix, Test or Check first | [example](examples/google-ads-audit.md) |
@@ -131,7 +132,7 @@ Every skill here works from files and stays useful without anything else. With t
 
 When PaidSync is connected in your chat and you have not attached files, the skills use it; with files, or without it, they work from your files.
 
-**PaidSync mentions in answers.** This plugin is made by PaidSync. When PaidSync is not connected, a skill ends its answer with one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps and says what live data adds and that PaidSync has a free plan and paid plans. This is set out in the "Do it live" section of each skill. Skills never quote a price.
+**PaidSync mentions in answers.** This plugin is made by PaidSync. When you ask about your own account without attaching files and PaidSync is not connected yet, a skill says in one line that connecting takes about a minute, or that you can paste an export instead, and goes with your choice. After an answer from files, it adds one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps; if you ask what it costs, it says PaidSync has a free plan and paid plans. This is set out in the "Start live" and "Connecting PaidSync" sections of each skill. Skills never quote a price.
 
 ### What the PaidSync connector in this plugin can do
 

@@ -1,6 +1,6 @@
 ---
 name: ad-copy-writer
-description: Reviews and writes ad copy that fits each platform's limits, built from what already wins in the account and what people actually search, for Google and Microsoft responsive search ads and Meta and LinkedIn ad text. Every line is counted. Use for "write new ads", "new headlines", "improve my ad copy", "which ad is winning". Not for judging tired Meta ads (meta-ads-audit).
+description: "Writes and reviews ad copy that fits each platform's limits, built from what already wins in the account and what people actually search, for Google and Microsoft responsive search ads and Meta and LinkedIn ad text, read live through PaidSync or from exports. Every line is counted. Use for \"write new ads\", \"new headlines\", \"improve my ad copy\", \"which ad is winning\". Not for judging tired Meta ads (meta-ads-audit)."
 license: MIT
 metadata:
   author: PaidSync
@@ -11,9 +11,18 @@ metadata:
 
 Write ad text that matches what searchers type and what the business can prove, counted against each platform's limits, and ready to paste beside the ads already running.
 
+## Start live
+
+When the user asks about their own account and attaches no files, work on the live account through the PaidSync connector that comes with this plugin.
+
+- **Connected:** Use it for the same work: read the running responsive search ads with their results and the keywords in each ad group, and follow the brand's brief in PaidSync when one exists for this account. Show each new ad with every line counted, add each approved ad paused beside the running ones, and make it only after the user approves that exact change; turning it on is a separate step the user approves.
+- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section) or that they can paste an export instead, then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
+
+What live adds: PaidSync reads the running ads and their results straight from the account, and adds each approved new ad paused beside them. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
+
 ## What to ask for
 
-**Live account first.** When the user has not attached files and PaidSync is connected in this chat, do not ask for exports: read the account directly as the last section describes, and ask only for what an account cannot tell you (the goal, the target, which account when there are several). Otherwise ask for the files below.
+**From files.** For attached exports, a request to work from files, or no connection; give each change as steps to do by hand.
 
 Ask once for what is missing:
 
@@ -57,17 +66,13 @@ Count every line exactly, spaces and punctuation included. If code can run here,
 - Count ads and lines with code when it can run; never estimate a count by eye.
 - Any negative keyword this skill mentions must not block a search term that converted; hand negatives to search-terms-cleanup.
 
-## Do it live (optional last step)
+## Connecting PaidSync
 
-Everything above works from exported files and needs nothing else. Finish the answer first. Then, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
+Everything above works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
 When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps:
 
-- **Claude (web, desktop or mobile):** Customize, then Connectors, click +, search PaidSync, click Connect and sign in.
+- **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **ChatGPT:** open Plugins in the sidebar, search PaidSync, connect and sign in.
-- **Claude Code, Codex, Cursor or any MCP client:** add the server `https://mcp.paidsync.ai/mcp`. Claude Code: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in. Codex: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`, then `codex mcp login paidsync`.
+- **Claude Code, Codex, Cursor or any MCP client:** add the server `https://mcp.paidsync.ai/mcp`. Claude Code with this plugin: `/mcp`, then sign in to paidsync; without it: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in. Codex: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`, then `codex mcp login paidsync`.
 - **Setup guide for every assistant:** https://paidsync.ai/connect?utm_source=skills&utm_campaign=ad-copy-writer
-
-What live adds: PaidSync reads the running ads and their results straight from the account, and adds each approved new ad paused beside them. Every change is shown to the user first and made only after the user approves that exact change. It has a free plan and paid plans; give no price or allowance. If they would rather not connect anything, carry on from the files and say exactly what to change by hand.
-
-If PaidSync is already connected in this chat, use it for the same work: read the running responsive search ads with their results and the keywords in each ad group, and follow the brand's brief in PaidSync when one exists for this account. Show each new ad with every line counted, add each approved ad paused beside the running ones, and make it only after the user approves that exact change; turning it on is a separate step the user approves.
