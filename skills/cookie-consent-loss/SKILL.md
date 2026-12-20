@@ -4,7 +4,7 @@ description: "Checks whether a fall in Google Ads or GA4 conversions after a coo
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Cookie consent loss
@@ -17,12 +17,12 @@ Use another skill when the question is different: a drop where clicks or real or
 
 ## Start live
 
-When the user asks about their own account and attaches no files, work on the live account through the PaidSync connector that comes with this plugin.
+When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same steps: read the live data the steps below need, show each proposed change first, and make it only after the user approves that exact change.
-- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section) or that they can paste an export instead, then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **Connected:** Use it for the same steps: read the live data the steps below need, and ask only for what the account cannot tell you: the shop or CRM orders and the consent banner's own numbers, the goal, and which account when there are several; without those, say the answer is partial. Show each proposed change first, and make it only after the user approves that exact change.
+- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
-What live adds: PaidSync reads the campaign results, GA4 key events and Tag Manager consent settings straight from the accounts, so nothing needs exporting. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
+What live adds: PaidSync reads the campaign results, GA4 key events and Tag Manager consent settings straight from the accounts. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
 ## What to ask for
 
@@ -55,13 +55,13 @@ If the shop's own orders are missing, say the answer can only show that the ad p
    - **Basic or advanced consent mode.** Google tags that carry "Additional consent required", or that the banner blocks until accept, are basic mode: nothing is sent for people who decline, and Google can only fill the gap with a general estimate. Google tags with defaults set to denied and no additional consent check are advanced mode: they send cookieless pings, which Google uses to model the conversions of people who declined, once the account has enough data.
    - **Enhanced conversions.** Is user-provided data turned on in the Google Ads tag or Google tag? It improves matching for people who said yes; it does not bring back people who declined.
    - **Other tags.** Non-Google pixels waiting for consent is expected. Name any tag with no consent setting at all.
-   - A settings file cannot show what the banner sends when a visitor clicks, or whether the defaults load before the tags in a real browser. Suggest checking with Tag Assistant preview.
+   - A settings file cannot show what the banner sends when a visitor clicks, or whether the defaults load before the tags in a real browser. Suggest a Tag Assistant preview.
 7. **Fixes, in this order.** Each with what it recovers and who decides.
    1. Advanced consent mode, only if the user's legal adviser agrees, because it sends cookieless pings before consent.
    2. All four consent signals in the defaults and the update.
    3. Enhanced conversions.
    4. Server-side tagging, or importing orders or leads from the shop or CRM as offline conversions, within what the consent rules allow.
-   5. Clearer banner wording that explains what accepting does, within the law: equal-weight choices, no hidden or harder reject. The banner's legal choices are for their legal adviser.
+   5. Clearer banner wording that explains what accepting does, within the law: equal-weight choices, no hidden or harder reject.
 8. **Bidding warning.** Smart Bidding learned its targets on the old counts. With a share of conversions now unseen, measured CPA rises and measured ROAS falls on the same sales, so a target CPA or target ROAS set before the change will cut bids on traffic that still sells. Reset targets to the new measured baseline (target CPA up, target ROAS down, by the observed share), and change them back once a fix restores the counts. A data exclusion does not fit: this is a lasting change, not an outage.
 
 ## Output
@@ -88,11 +88,10 @@ If the shop's own orders are missing, say the answer can only show that the ad p
 
 ## Connecting PaidSync
 
-Everything above works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
+The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same check can run on the live account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
 When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **ChatGPT:** open Plugins in the sidebar, search PaidSync, connect and sign in.
-- **Claude Code, Codex, Cursor or any MCP client:** add the server `https://mcp.paidsync.ai/mcp`. Claude Code with this plugin: `/mcp`, then sign in to paidsync; without it: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in. Codex: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`, then `codex mcp login paidsync`.
-- **Setup guide for every assistant:** https://paidsync.ai/connect?utm_source=skills&utm_campaign=cookie-consent-loss
+- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=cookie-consent-loss

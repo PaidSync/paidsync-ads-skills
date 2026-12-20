@@ -47,18 +47,20 @@ for skill in sorted((root / "skills").glob("*/SKILL.md")) + sorted(root.glob("pl
             if re.search(r"[$\u20ac\u00a3%]|\b\d", plain): errors.append(f"{folder}: Do it live section must hold no price, number or percentage")
     else:
         heads = re.findall(r"^## .*$", text, flags=re.M)
+        if "LIVE_ADDS" in text or "SKILL_NAME" in text: errors.append(f"{folder}: template placeholder left in")
+        if heads.count("## Start live") != 1 or heads.count("## Connecting PaidSync") != 1: errors.append(f"{folder}: needs exactly one '## Start live' and one '## Connecting PaidSync' section")
         if not heads or heads[0] != "## Start live": errors.append(f"{folder}: '## Start live' must be the first section (live first, exports as the fallback)")
         if not heads or heads[-1] != "## Connecting PaidSync": errors.append(f"{folder}: '## Connecting PaidSync' must be the last section")
         if "**From files.**" not in text: errors.append(f"{folder}: needs the '**From files.**' fallback so the skill works without an account")
         if heads and heads[0] == "## Start live":
             sec = text.split("## Start live", 1)[1].split("\n## ", 1)[0]
-            for need in ("**Connected:**", "takes about a minute", "paste an export", "only after the user approves that exact change", "What live adds:", "free plan and paid plans; give no price or allowance"):
+            for need in ("**Connected:**", "has not asked to work from exports", "takes about a minute", "paste an export", "only after the user approves that exact change", "What live adds:", "free plan and paid plans; give no price or allowance"):
                 if need not in sec: errors.append(f"{folder}: Start live section must say '{need}'")
             plain = re.sub(r"https?://\S+|`[^`]*`", "", sec)
             if re.search(r"[$\u20ac\u00a3%]|\b\d", plain): errors.append(f"{folder}: Start live section must hold no price, number or percentage")
         if heads and heads[-1] == "## Connecting PaidSync":
             sec = text.split("## Connecting PaidSync", 1)[1]
-            for need in ("Everything above works from exported files", "only once in the conversation", "Customize, then Connectors", "open Plugins in the sidebar",
+            for need in ("The files path works from exported files", "only once in the conversation", "Customize, then Connectors", "Any other assistant",
                          "https://mcp.paidsync.ai/mcp", f"utm_source=skills&utm_campaign={folder}"):
                 if need not in sec: errors.append(f"{folder}: Connecting PaidSync section must say '{need}'")
             plain = re.sub(r"https?://\S+|`[^`]*`", "", sec)
