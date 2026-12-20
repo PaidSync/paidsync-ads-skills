@@ -16,7 +16,7 @@ Take someone from "I just installed this" to a first real answer about their own
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the first read in the steps below. When the user has several accounts and has not said which, list them by name and ask; never guess. Change nothing in this skill: any change goes through the matching skill, shown first and made only after the user approves that exact change.
-- **PaidSync not in this chat yet:** ask only the goal question first, unless they already gave a goal. After that, say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop and wait for their choice. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** ask only the goal question first, unless they already gave a goal. After that, say only one plain line: connecting PaidSync takes about a minute, or they can paste an export. Put no steps, links or commands in that line. Then stop and wait for their choice. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: the first answer comes from the account as it is today, with no export to find or download. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -58,5 +58,5 @@ The files path works from exported files and needs nothing else. After an answer
 When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Claude Code:** run `/mcp`, then sign in to paidsync; this plugin already adds the connector.
 - **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=ads-get-started

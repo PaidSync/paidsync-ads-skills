@@ -16,7 +16,7 @@ Answer one question with evidence: which spend brought nothing back and probably
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the same check: ask which accounts and dates, start from PaidSync's wasted spend report for Google Ads, then read the search terms, keywords and ads it points to, plus Microsoft Advertising search terms and Meta and LinkedIn results by ad set or campaign when those are connected. Apply every rule below. Show each proposed change first (the exact negatives with their level, or the exact items to pause), and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
-- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute, or they can paste an export. Put no steps, links or commands in that line. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads search terms, ads and spend straight from every connected account, so the waste list is current and the negatives and pauses can be applied from the chat. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -101,5 +101,5 @@ The files path works from exported files and needs nothing else. After an answer
 When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Claude Code:** run `/mcp`, then sign in to paidsync; this plugin already adds the connector.
 - **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=ad-waste-finder

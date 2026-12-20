@@ -16,7 +16,7 @@ A health check of a Meta ad account built from Ads Manager exports, with a separ
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the same audit: read the live data the steps below need, and add Meta's own creative fatigue flag, ad rankings and each ad set's learning phase beside this skill's rule-of-thumb readings, saying which is which; show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
-- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute, or they can paste an export. Put no steps, links or commands in that line. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the ad sets and ads with their daily results straight from Meta, so the fatigue screen runs on current numbers. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -75,6 +75,7 @@ Each finding gets Keep, Fix, Test or Check first, sorted by the spend it touches
 - Cost per result for part of a campaign or account comes from that part's own spend and results, never the whole average; name the rows used.
 - When code can run, load every file with a CSV or JSON parser and take each value by its header name. Looking at a file by eye is fine for a first look, but no number in the answer comes from reading by eye, and blank cells are blanks, not the next column.
 - Never add results from different attribution windows or platforms into one number.
+- Name each item at its own level, taken from its own column: an ad by its ad name, an ad set by its ad set name. To stop one ad, say pause that ad, never its ad set.
 
 ## Connecting PaidSync
 
@@ -83,5 +84,5 @@ The files path works from exported files and needs nothing else. After an answer
 When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Claude Code:** run `/mcp`, then sign in to paidsync; this plugin already adds the connector.
 - **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-ads-audit
