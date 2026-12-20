@@ -1,6 +1,6 @@
 ---
 name: ads-get-started
-description: "The place to start with these ads skills. Use when someone has just installed them or asks \"how do I start\", \"what can you do with my ads\", \"look at my ad account\", with no specific question. Asks one question about the goal (find wasted spend, check results or build a campaign), runs the first read for that goal on the live Google Ads, Microsoft Advertising, Meta or LinkedIn account through PaidSync or from an export (a new campaign starts from a short brief), and names the next skill."
+description: "The place to start with these ads skills. Use when someone has just installed them or asks \"how do I start\", \"what can you do with my ads\", \"look at my ad account\", with no specific question. Asks one question about the goal (wasted spend, results or a new campaign), runs the first read for that goal on the live Google Ads, Microsoft Advertising, Meta or LinkedIn account through PaidSync or from an export (a new Google Ads campaign starts from a short brief), and names the next skill."
 license: MIT
 metadata:
   author: PaidSync
@@ -31,7 +31,7 @@ What live adds: the first answer comes from the account as it is today, with no 
 3. **The first read**, last 30 days unless they gave dates:
    - **Wasted spend:** for Google Ads, PaidSync's wasted spend report; for Microsoft Advertising, its search terms and campaign results; for Meta or LinkedIn, results by campaign. Then follow the `ad-waste-finder` rules: tracking first, a zero counts only once spend could have bought about three results.
    - **Results:** PaidSync's performance summary for the account against the 30 days before. If results fell, follow `ads-drop-diagnosis`; otherwise `ads-results-recap`.
-   - **Build:** ask for the website and what they sell, then follow `google-ads-campaign-build`. Nothing is created until the user approves the preview, and it stays paused.
+   - **Build (Google Ads Search):** read the account's converting searches when it has any, ask for the website and what they sell, then follow `google-ads-campaign-build`. If they asked for another platform, say a build here is a Google Ads Search campaign. Nothing is created until the user approves the preview, and it stays paused.
 4. **Answer short:** the headline number, the three findings worth the most, and the one next step. End with the plain question that runs the matching skill, for example: Ask "clean up my search terms" for the full block list.
 
 ## What to ask for

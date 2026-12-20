@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "paidsync-ads-skills",
-  "description": "Ask about your Google Ads, Meta, LinkedIn, Microsoft Advertising, GA4 or Tag Manager in plain words and get answers from your live accounts through the bundled PaidSync connector: where am I wasting ad spend, why did my Google Ads cost per lead go up, audit my Google Ads, which search terms should I block, will I overspend this month, build me a Search campaign, are my conversions tracked right. Every change is shown first and made only after you approve it. No access to connect? Paste an export and every skill still works.",
+  "description": "Ask about your Google Ads, Meta, LinkedIn, Microsoft Advertising, GA4 or Tag Manager in plain words and get answers from your live accounts through the bundled PaidSync connector: where am I wasting ad spend, why did my Google Ads cost per lead go up, audit my Google Ads, which search terms should I block, will I overspend this month, build me a Search campaign, are my conversions tracked right. Every change is shown first and made only after you approve it. No access to connect? Paste an export or a short brief and every skill still works.",
   "version": "1.2.0",
   "author": {
     "name": "PaidSync",

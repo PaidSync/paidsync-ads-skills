@@ -15,7 +15,7 @@ Answer one question with evidence: which spend brought nothing back and probably
 
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same check: ask which accounts and dates, start from PaidSync's wasted spend report for Google Ads, then read the search terms, keywords and ads it points to, plus Meta and LinkedIn results by ad set or campaign when those are connected. Apply every rule below: tracking first, the bar of spend that could have bought about three results, and each negative tested against the searches that converted. Show each proposed change first (the exact negatives with their level, or the exact items to pause), and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
+- **Connected:** Use it for the same check: ask which accounts and dates, start from PaidSync's wasted spend report for Google Ads, then read the search terms, keywords and ads it points to, plus Microsoft Advertising search terms and Meta and LinkedIn results by ad set or campaign when those are connected. Apply every rule below: tracking first, the bar of spend that could have bought about three results, and each negative tested against the searches that converted. Show each proposed change first (the exact negatives with their level, or the exact items to pause), and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
 - **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads search terms, ads and spend straight from every connected account, so the waste list is current and the negatives and pauses can be applied from the chat. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
@@ -73,7 +73,7 @@ A screenshot of a report table works for a rough first pass. Say that a screensh
 
 ## Output
 
-Use this order. Every number comes from the files, with the file it came from.
+Use this order. Every number comes from the account or the files, with its source.
 
 1. **The answer.** One or two sentences: how much spend sits in **Cut** items (non-overlapping, each dollar once), out of how much in total, and what the top fixes cover. Give the Watch and Check first amounts separately, never inside the Cut figure.
 2. **What I read.** The coverage line, including the hidden share of search spend.

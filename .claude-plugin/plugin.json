@@ -2,7 +2,7 @@
   "name": "paidsync-ads-skills",
   "displayName": "Google Ads and Meta Ads Skills by PaidSync.ai",
   "version": "1.2.0",
-  "description": "Ask about your Google Ads, Meta, LinkedIn, Microsoft Advertising, GA4 or Tag Manager in plain words and get answers from your live accounts through the bundled PaidSync connector: where am I wasting ad spend, why did my Google Ads cost per lead go up, audit my Google Ads, which search terms should I block, will I overspend this month, build me a Search campaign, are my conversions tracked right. Every change is shown first and made only after you approve it. No access to connect? Paste an export and every skill still works.",
+  "description": "Ask about your Google Ads, Meta, LinkedIn, Microsoft Advertising, GA4 or Tag Manager in plain words and get answers from your live accounts through the bundled PaidSync connector: where am I wasting ad spend, why did my Google Ads cost per lead go up, audit my Google Ads, which search terms should I block, will I overspend this month, build me a Search campaign, are my conversions tracked right. Every change is shown first and made only after you approve it. No access to connect? Paste an export or a short brief and every skill still works.",
   "author": {
     "name": "PaidSync",
     "email": "support@paidsync.ai",

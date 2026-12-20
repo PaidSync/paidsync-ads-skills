@@ -17,7 +17,7 @@ Answer in the user's language.
 
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same steps: read the live data the steps below need, show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you: which calls became sales, from the CRM or call tracking tool, the goal, and which account when there are several. Without those, say the answer is partial.
+- **Connected:** Use it for the same steps: read the live data the steps below need, show each proposed change first, and make it only after the user approves that exact change. Ask only for what the account cannot tell you: which calls became sales, from the CRM or call tracking tool, the goal, and which account when there are several. Without those, say the answer is partial.
 - **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the call details and the call action settings straight from the account, so nothing needs exporting or writing down. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.

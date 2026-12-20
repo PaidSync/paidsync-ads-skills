@@ -9,13 +9,13 @@ metadata:
 
 # Google Ads audit
 
-A structured health check of a Google Ads or Microsoft Advertising account, built only from what the user exports, with every finding tied to a row and scored by the spend it touches.
+A structured health check of a Google Ads or Microsoft Advertising account, built from the live account or the user's exports, with every finding tied to a row and scored by the spend it touches.
 
 ## Start live
 
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same audit: ask which Google Ads account when there are several and which dates, run PaidSync's full account audit as a starting list, then read the conversion actions with their primary setting and counting, each campaign's networks, locations, bidding and budget, keywords with Quality Score, ads with ad strength, search terms and the change history for the same dates. Score every finding with the rules below; PaidSync's audit is evidence, not the verdict. Show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
+- **Connected:** Use it for the same audit: ask which Google Ads or Microsoft Advertising account when there are several and which dates, run PaidSync's full account audit as a starting list for Google Ads, then read the conversion actions with their primary setting and counting, each campaign's networks, locations, bidding and budget, keywords with Quality Score, ads with ad strength, search terms and the change history for the same dates. Score every finding with the rules below; PaidSync's audit is evidence, not the verdict. Show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which account when there are several).
 - **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the account's settings, results and change history directly, so the audit covers what exports leave out. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.

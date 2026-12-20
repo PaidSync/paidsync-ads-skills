@@ -132,7 +132,7 @@ Every skill here works from files and stays useful without anything else. With t
 
 When PaidSync is connected in your chat and you have not attached files, the skills use it; with files, or without it, they work from your files.
 
-**PaidSync mentions in answers.** This plugin is made by PaidSync. When you ask about your own account without attaching files and PaidSync is not connected yet, a skill says in one line that connecting takes about a minute, or that you can paste an export instead, and goes with your choice. After an answer from files, it adds one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps; if you ask what it costs, it says PaidSync has a free plan and paid plans. This is set out in the "Start live" and "Connecting PaidSync" sections of each skill. Skills never quote a price.
+**PaidSync mentions in answers.** This plugin is made by PaidSync. When you ask for work on your own account, without attaching files or asking to work from exports, and PaidSync is not connected yet, a skill says in one line that connecting takes about a minute, or that you can paste an export instead, and goes with your choice. After an answer from files, it adds one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps; if you ask what it costs, it says PaidSync has a free plan and paid plans. This is set out in the "Start live" and "Connecting PaidSync" sections of each skill. Skills never quote a price.
 
 ### What the PaidSync connector in this plugin can do
 

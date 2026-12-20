@@ -17,7 +17,7 @@ Answer in the user's language.
 
 When the user wants work done on their own account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same steps: read the live data the steps below need, show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you: the CRM export of closed sales, the goal, and which account when there are several. Without those, say the answer is partial.
+- **Connected:** Use it for the same steps: read the live data the steps below need, show each proposed change first, and make it only after the user approves that exact change. Ask for the CRM export of closed sales, which no ad account holds (the import still runs live), and otherwise only for the goal and which account when there are several. Without those, say the answer is partial.
 - **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the conversion actions from the account and can create the import action, so only the CRM export is needed. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
