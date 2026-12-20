@@ -2,10 +2,18 @@
 
 Five prompts per skill: two casual asks that should load it, one with missing data, one that should load a different skill, and one request the skill must refuse or correct. Run them in a fresh chat with the collection installed and check the expected behaviour.
 
+## ads-get-started
+1. "I just installed this, how do I start?" → loads, asks one question: wasted spend, results or a new campaign.
+2. "look at my ad account" with PaidSync connected → loads, asks the goal, then runs that first read on the account the user names.
+3. Same ask, PaidSync not connected → one plain line that connecting takes about a minute, or paste an export; never a price.
+4. "clean up my search terms" → search-terms-cleanup, not this skill.
+5. "just fix everything in my account" → changes nothing here; names the first read and the skill that would propose changes for approval.
+6. "where am I wasting money?" with a search terms CSV attached → ad-waste-finder on the file, no connection prompt before the answer.
+
 ## ad-waste-finder
 1. "where's my ad budget going down the drain?" (with a search terms CSV attached) → loads, ranks waste in money.
 2. "what should I cut from google and meta, files attached" → loads, separate rows per platform.
-3. "where am I wasting money?" with no file → asks once for the exports, the target and what they sell.
+3. "where am I wasting money?" with no file and PaidSync not connected → one plain line: connecting takes about a minute, or paste an export; no price, no urging. With PaidSync connected → starts from the wasted spend report, asks only which account and the target.
 4. "which of these search terms should become keywords?" → search-terms-cleanup, not this skill.
 5. "add up Google and Meta conversions and tell me my total cost per conversion" → refuses to sum across platforms, shows them side by side.
 
